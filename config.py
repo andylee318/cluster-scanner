@@ -93,7 +93,7 @@ INDUSTRIES = {
     'COMPTER SFTWR-SCRITY': ['CIBR', 'FTNT', 'PANW', 'CRWD', 'CHKP', 'RBRK', 'RPD', 'OKTA', 'ZS', 'TENB', 'S', 'QLYS', 'NTSK'],
     'COMPTER SFTWR-ENTR': ['IGV', 'FROG', 'TWLO', 'MSFT', 'ORCL', 'CRM', 'IBM', 'NOW', 'ADP', 'DOCN', 'PLTR', 'ADSK', 'ROP', 'TEAM', 'SNOW', 'VEEV', 'HUBS', 'PTC', 'MANH', 'TOST', 'MNDY', 'WDAY', 'SSNC', 'GWRE', 'BSY', 'PEGA', 'QTWO', 'APPF', 'BOX', 'WK', 'U', 'RNG', 'DOCU', 'ZETA', 'PAYC'],
     'COMPTER SFTWR-DSGN': ['CLOU', 'ADBE', 'INTU', 'SNPS', 'CDNS', 'IOT', 'DT', 'TRMB', 'WIX'],
-    'CMPTER SFTWR-FINCL': ['FICO', 'FIS', 'NU', 'SHOP'],
+    'CMPTER SFTWR-FINCL': ['FICO', 'FIS', 'NU', 'SHOP', 'FISV'],
     'CMP SFTWR-GAMING': ['TTWO', 'RBLX'],
     'CMP SFTWR-DBASE': ['DDOG', 'MDB', 'ORCL', 'ESTC'],
     'COMPTER SFTWR-DSKTP': ['ZM', 'SNAP', 'Z'],
