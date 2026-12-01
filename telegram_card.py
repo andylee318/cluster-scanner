@@ -7,14 +7,14 @@ text: header roll-up, summary counts, detail sections) and lays it out as:
 
     ┌──────────── title bar (time) ────────────┐
     │ 10 stat tiles (count per signal)          │
-    │ ALL TICKERS box                           │
     │ section cards in 2 columns (masonry)      │
     └───────────────────────────────────────────┘
 
 Underlined (<u>…</u>) industries — those in more than one cluster type —
 are drawn bold + underlined in gold.
 
-The ticker roll-up is also sent as the photo caption, so tickers stay
+The ALL TICKERS roll-up is not drawn in the picture; it is sent as the
+photo caption instead, so tickers stay
 copy-pasteable (text inside an image can't be copied).
 """
 
@@ -259,8 +259,6 @@ def render_card(body, title="Cluster Scanner", subtitle=""):
     tile_rows = -(-len(SECTIONS) // tiles_per_row)
     tiles_h = tile_rows * tile_h + (tile_rows - 1) * 12
 
-    all_lines = _wrap(all_text, F_BODY, WIDTH - 2 * PAD - 2 * CARD_PAD) if all_text else []
-    all_h = (HEAD_H + 10 + LINE_H * len(all_lines) + CARD_PAD) if all_text else 0
 
     col_w = (WIDTH - 2 * PAD - (COLS - 1) * GAP) / COLS
     # Masonry: place each card in whichever column is currently shortest.
@@ -273,7 +271,7 @@ def render_card(body, title="Cluster Scanner", subtitle=""):
         col_y[c] += h + GAP
 
     top = PAD + 90
-    grid_top = top + tiles_h + GAP + (all_h + GAP if all_h else 0)
+    grid_top = top + tiles_h + GAP
     height = int(grid_top + max(col_y) + PAD - (GAP if sections else 0))
 
     img = Image.new("RGB", (WIDTH, height), BG)
@@ -297,19 +295,6 @@ def render_card(body, title="Cluster Scanner", subtitle=""):
         d.rectangle([tx + 2, ty + 14, tx + 8, ty + tile_h - 14], fill=color if active else CARD_BORDER)
         d.text((tx + 22, ty + 10), str(n), font=F_TILE_NUM, fill=color if active else MUTED)
         d.text((tx + 22, ty + 60), label, font=F_TILE_LBL, fill=TEXT if active else MUTED)
-
-    # --- all tickers
-    y = top + tiles_h + GAP
-    if all_text:
-        x0, x1 = PAD, WIDTH - PAD
-        d.rounded_rectangle([x0, y, x1, y + all_h], radius=14, fill=CARD, outline=CARD_BORDER)
-        d.text((x0 + CARD_PAD, y + HEAD_H / 2), all_title, font=F_HEAD, fill=GOLD, anchor="lm")
-        d.line([x0 + CARD_PAD, y + HEAD_H, x1 - CARD_PAD, y + HEAD_H], fill=CARD_BORDER, width=1)
-        ly = y + HEAD_H + 10
-        for ln in all_lines:
-            d.text((x0 + CARD_PAD, ly), ln, font=F_BODY, fill=TEXT)
-            ly += LINE_H
-        y += all_h + GAP
 
     # --- section cards
     for c, cy, sec, laid, h in placed:
