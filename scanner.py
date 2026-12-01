@@ -131,6 +131,11 @@ VOLUME_PCT_LATER = 0.60   # anything later
 # Telegram's hard limit is 4096 chars per message; stay a bit under it.
 TELEGRAM_MAX_CHARS = 4000
 
+# Alert is sent as ONE picture. While validating the picture, also send the
+# old text messages. Set to False to send the picture only.
+# (If the picture fails, the text is always sent as a fallback.)
+ALSO_SEND_TEXT = True
+
 # Download retry behaviour for tickers that failed in the parallel batch.
 DOWNLOAD_RETRY_ROUNDS = 2
 DOWNLOAD_RETRY_SLEEP_SEC = 1.0
@@ -912,10 +917,14 @@ def main():
             subtitle=now_et.strftime("%a %d %b %Y  %H:%M ET"),
         )
         print(f"Telegram image sent ({method}):", subject)
+        image_ok = True
     except Exception as e:
         print(f"Image send failed ({e}) — falling back to text.", file=sys.stderr)
+        image_ok = False
+
+    if ALSO_SEND_TEXT or not image_ok:
         send_telegram(body)
-        print("Telegram message sent:", subject)
+        print("Telegram text sent:", subject)
 
     save_state({"date": today_str, "sig": sig})
 
