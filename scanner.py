@@ -75,6 +75,7 @@ import numpy as np
 import yfinance as yf
 
 from config import INDUSTRIES, KNOWN_STOCKS
+from telegram_card import send_telegram_image
 
 # ------------------------------------------------------------------------
 # CONFIG
@@ -900,8 +901,21 @@ def main():
     # compose the Telegram message (send_telegram splits it if it's too long)
     body = "\n".join(header + summary + details)
 
-    send_telegram(body)
-    print("Telegram message sent:", subject)
+    # Send everything as ONE image (sections laid out as cards). If the
+    # image can't be built/sent for any reason, fall back to plain text.
+    try:
+        method = send_telegram_image(
+            TELEGRAM_BOT_TOKEN,
+            TELEGRAM_CHAT_ID,
+            body,
+            title="Cluster Scanner",
+            subtitle=now_et.strftime("%a %d %b %Y  %H:%M ET"),
+        )
+        print(f"Telegram image sent ({method}):", subject)
+    except Exception as e:
+        print(f"Image send failed ({e}) — falling back to text.", file=sys.stderr)
+        send_telegram(body)
+        print("Telegram message sent:", subject)
 
     save_state({"date": today_str, "sig": sig})
 
