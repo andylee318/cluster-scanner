@@ -104,6 +104,13 @@ GAP_MIN_PER_INDUSTRY = 2  # min tickers per industry to count as a gap-up cluste
 # Volatility Z-score threshold (daily range vs its own 20-day mean/stdev)
 VOLATILITY_Z_THRESHOLD = 2.0
 
+# Liquidity filter applied to EVERY section (same as the KY Indicator):
+#   price >= $20 and < $3000, and 50-day avg dollar volume >= $20M
+#   (50-day avg volume of the prior 50 completed days x latest price).
+LIQ_MIN_PRICE = 20
+LIQ_MAX_PRICE = 3000
+LIQ_MIN_DOLLAR_VOL_M = 20
+
 # Minimum gap size (%) between yesterday's high and today's low for a
 # bullish gap-up to be reported. 0 = report every gap, no matter how small.
 # Bump this up (e.g. 1.0, 2.0) if the list gets noisy.
@@ -400,6 +407,29 @@ def build_industry_clusters(hits_set, min_count):
     return clusters
 
 
+def find_liquid_tickers(ext_dfs):
+    """Tickers passing the liquidity filter: latest price $20..$3000 and
+    50-day avg volume x latest price >= $20M. The volume average uses the
+    prior 50 completed days (today's partial bar excluded, same as the
+    Volume cluster), so it doesn't depend on how far into the session the
+    run is. Tickers with fewer than 51 bars of history are excluded."""
+    liquid = set()
+    for t, df in ext_dfs.items():
+        try:
+            if len(df) < 51:
+                continue
+            price = float(df["Close"].iloc[-1])
+            avg_vol50 = float(df["Volume"].iloc[-51:-1].mean())
+            if pd.isna(price) or pd.isna(avg_vol50):
+                continue
+            dollar_vol_m = avg_vol50 * price / 1_000_000
+            if LIQ_MIN_PRICE <= price < LIQ_MAX_PRICE and dollar_vol_m >= LIQ_MIN_DOLLAR_VOL_M:
+                liquid.add(t)
+        except Exception:
+            continue
+    return liquid
+
+
 def find_multi_cluster_industries(*cluster_dicts):
     """Returns the set of industry names that appear in MORE THAN ONE of the
     given cluster dicts (e.g. an industry that clusters on both Engulfing
@@ -683,16 +713,22 @@ def main():
     # Keep max_1d_moves_1y.json current (completed bars only).
     update_max_moves_file(record_dfs)
 
-    botak_hits = {t for t, df in dfs.items() if detect_botak_today(df)}
-    engulf_hits = {t for t, df in dfs.items() if detect_engulfing_today(df)}
-    upper_wick_hits = {t for t, df in dfs.items() if detect_long_upper_wick_today(df)}
-    lower_wick_hits = {t for t, df in dfs.items() if detect_long_lower_wick_today(df)}
-    volume_hits = {t for t, df in ext_dfs.items() if detect_volume_cluster_today(df)}
+    # Liquidity gate for every section below: price $20..$3000 and
+    # 50-day avg dollar volume >= $20M (uses the 4mo ext_dfs download).
+    liquid = find_liquid_tickers(ext_dfs)
+    print(f"{len(liquid)} tickers pass the liquidity filter "
+          f"(${LIQ_MIN_PRICE}-${LIQ_MAX_PRICE}, 50D avg $vol >= ${LIQ_MIN_DOLLAR_VOL_M}M).")
+
+    botak_hits = {t for t, df in dfs.items() if t in liquid and detect_botak_today(df)}
+    engulf_hits = {t for t, df in dfs.items() if t in liquid and detect_engulfing_today(df)}
+    upper_wick_hits = {t for t, df in dfs.items() if t in liquid and detect_long_upper_wick_today(df)}
+    lower_wick_hits = {t for t, df in dfs.items() if t in liquid and detect_long_lower_wick_today(df)}
+    volume_hits = {t for t, df in ext_dfs.items() if t in liquid and detect_volume_cluster_today(df)}
     # Reuses record_dfs (already downloaded above) — no extra download.
-    ath_hits = find_52w_ath_hits(record_dfs)
+    ath_hits = find_52w_ath_hits(record_dfs) & liquid
     # Gap-up check only needs today + yesterday, so the "dfs" (5d) download
     # is enough — no need for the 1y record_dfs history here anymore.
-    gap_up_hits = find_gap_up_hits(dfs)
+    gap_up_hits = {t: v for t, v in find_gap_up_hits(dfs).items() if t in liquid}
 
     botak_clusters = build_industry_clusters(botak_hits, BOTAK_MIN_PER_INDUSTRY)
     engulf_clusters = build_industry_clusters(engulf_hits, ENGULF_MIN_PER_INDUSTRY)
@@ -714,8 +750,12 @@ def main():
         gap_up_clusters,
     )
 
-    new_up_records, new_down_records = find_record_breakers(record_dfs)
-    volatility_hits = find_volatility_hits(ext_dfs)
+    new_up_records, new_down_records = find_record_breakers(
+        {t: df for t, df in record_dfs.items() if t in liquid}
+    )
+    volatility_hits = find_volatility_hits(
+        {t: df for t, df in ext_dfs.items() if t in liquid}
+    )
 
     if (
         not botak_clusters
