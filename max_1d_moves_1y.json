@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T15:02:45Z",
+  "generated_at": "2026-12-02T15:02:45Z",
   "window_days": 365,
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source": "yfinance daily auto-adjusted close",
   "tickers": {
     "A": {
@@ -9,2141 +9,2141 @@
       "gain_date": "2026-05-28",
       "max_1d_drop_pct": -5.02,
       "drop_date": "2026-04-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 181.25
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 179.81
     },
     "AA": {
       "max_1d_gain_pct": 8.67,
       "gain_date": "2026-01-05",
       "max_1d_drop_pct": -9.47,
       "drop_date": "2026-06-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 36.47
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 37.58
     },
     "AAL": {
       "max_1d_gain_pct": 9.17,
       "gain_date": "2026-06-11",
       "max_1d_drop_pct": -8.32,
       "drop_date": "2026-07-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 12.85
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 12.59
     },
     "AAOI": {
       "max_1d_gain_pct": 56.88,
       "gain_date": "2026-02-27",
       "max_1d_drop_pct": -20.89,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 42.08
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 43.8
     },
     "AAPL": {
       "max_1d_gain_pct": 5.31,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -7.35,
       "drop_date": "2026-07-31",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 354.0
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 351.19
     },
     "ABBV": {
       "max_1d_gain_pct": 6.25,
       "gain_date": "2026-06-22",
       "max_1d_drop_pct": -5.2,
       "drop_date": "2026-03-18",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 291.1
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 284.83
     },
     "ABNB": {
       "max_1d_gain_pct": 17.43,
       "gain_date": "2026-08-07",
       "max_1d_drop_pct": -7.56,
       "drop_date": "2026-09-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 178.11
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 184.54
     },
     "ABT": {
       "max_1d_gain_pct": 10.71,
       "gain_date": "2026-07-16",
       "max_1d_drop_pct": -10.04,
       "drop_date": "2026-01-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 106.23
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 104.85
     },
     "ACHR": {
       "max_1d_gain_pct": 19.59,
       "gain_date": "2026-07-20",
       "max_1d_drop_pct": -13.17,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 3.33
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 3.51
     },
     "ACLS": {
       "max_1d_gain_pct": 22.41,
       "gain_date": "2026-05-06",
       "max_1d_drop_pct": -18.97,
       "drop_date": "2026-07-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 106.69
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 110.29
     },
     "ACN": {
       "max_1d_gain_pct": 15.78,
       "gain_date": "2026-10-01",
       "max_1d_drop_pct": -17.97,
       "drop_date": "2026-06-18",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 238.35
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 227.66
     },
     "ADBE": {
       "max_1d_gain_pct": 7.36,
       "gain_date": "2026-05-29",
       "max_1d_drop_pct": -7.58,
       "drop_date": "2026-03-13",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 226.43
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 223.14
     },
     "ADI": {
       "max_1d_gain_pct": 9.49,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -17.37,
       "drop_date": "2026-11-24",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 350.87
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 369.19
     },
     "ADP": {
       "max_1d_gain_pct": 7.98,
       "gain_date": "2026-04-29",
       "max_1d_drop_pct": -5.04,
       "drop_date": "2026-02-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 315.16
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 312.42
     },
     "ADSK": {
       "max_1d_gain_pct": 7.78,
       "gain_date": "2026-09-14",
       "max_1d_drop_pct": -8.26,
       "drop_date": "2026-09-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 241.56
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 247.66
     },
     "AEHR": {
       "max_1d_gain_pct": 27.86,
       "gain_date": "2026-07-21",
       "max_1d_drop_pct": -19.2,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 46.35
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 54.02
     },
     "AEO": {
       "max_1d_gain_pct": 15.07,
       "gain_date": "2025-12-03",
       "max_1d_drop_pct": -13.97,
       "drop_date": "2026-09-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 21.95
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 22.06
     },
     "AEP": {
       "max_1d_gain_pct": 3.42,
       "gain_date": "2026-02-12",
       "max_1d_drop_pct": -3.79,
       "drop_date": "2026-08-21",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 127.02
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 127.97
     },
     "AFRM": {
       "max_1d_gain_pct": 11.77,
       "gain_date": "2025-12-16",
       "max_1d_drop_pct": -11.99,
       "drop_date": "2026-02-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 63.02
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 65.53
     },
     "AI": {
       "max_1d_gain_pct": 14.78,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -18.53,
       "drop_date": "2026-02-26",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 10.46
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 10.79
     },
     "AIG": {
       "max_1d_gain_pct": 6.1,
       "gain_date": "2025-12-10",
       "max_1d_drop_pct": -7.48,
       "drop_date": "2026-01-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 81.94
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 80.81
     },
     "AKAM": {
       "max_1d_gain_pct": 26.58,
       "gain_date": "2026-05-08",
       "max_1d_drop_pct": -16.66,
       "drop_date": "2026-04-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 94.1
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 96.5
     },
     "ALAB": {
       "max_1d_gain_pct": 23.16,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -21.41,
       "drop_date": "2026-02-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 219.25
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 226.33
     },
     "ALB": {
       "max_1d_gain_pct": 16.31,
       "gain_date": "2026-04-16",
       "max_1d_drop_pct": -9.41,
       "drop_date": "2026-02-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 82.45
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 83.15
     },
     "ALGM": {
       "max_1d_gain_pct": 14.65,
       "gain_date": "2026-06-29",
       "max_1d_drop_pct": -14.24,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 29.16
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 31.42
     },
     "ALGN": {
       "max_1d_gain_pct": 8.88,
       "gain_date": "2026-02-05",
       "max_1d_drop_pct": -6.91,
       "drop_date": "2026-02-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 161.7
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 160.0
     },
     "AMAT": {
       "max_1d_gain_pct": 14.97,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -13.58,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 331.63
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 345.56
     },
     "AMBA": {
       "max_1d_gain_pct": 28.04,
       "gain_date": "2026-06-30",
       "max_1d_drop_pct": -21.41,
       "drop_date": "2026-05-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 36.46
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 38.24
     },
     "AMD": {
       "max_1d_gain_pct": 18.61,
       "gain_date": "2026-05-06",
       "max_1d_drop_pct": -17.31,
       "drop_date": "2026-02-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 427.78
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 463.7
     },
     "AMGN": {
       "max_1d_gain_pct": 8.15,
       "gain_date": "2026-02-04",
       "max_1d_drop_pct": -10.08,
       "drop_date": "2026-09-08",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 466.52
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 466.63
     },
     "AMKR": {
       "max_1d_gain_pct": 15.11,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -24.74,
       "drop_date": "2026-07-28",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 35.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 36.95
     },
     "AMPX": {
       "max_1d_gain_pct": 21.5,
       "gain_date": "2026-05-28",
       "max_1d_drop_pct": -27.4,
       "drop_date": "2026-05-07",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 7.02
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 7.81
     },
     "AMT": {
       "max_1d_gain_pct": 9.3,
       "gain_date": "2026-10-09",
       "max_1d_drop_pct": -4.1,
       "drop_date": "2026-08-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 184.57
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 182.17
     },
     "AMZN": {
       "max_1d_gain_pct": 15.32,
       "gain_date": "2026-07-31",
       "max_1d_drop_pct": -5.55,
       "drop_date": "2026-02-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 258.74
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 262.48
     },
     "ANET": {
       "max_1d_gain_pct": 9.0,
       "gain_date": "2026-11-09",
       "max_1d_drop_pct": -13.61,
       "drop_date": "2026-05-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 182.13
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 195.71
     },
     "ANF": {
       "max_1d_gain_pct": 35.67,
       "gain_date": "2026-08-26",
       "max_1d_drop_pct": -17.69,
       "drop_date": "2026-01-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 186.12
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 191.37
     },
     "ANT": {
       "max_1d_gain_pct": 15.86,
       "gain_date": "2026-11-30",
       "max_1d_drop_pct": -8.5,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 106.45
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 110.76
     },
     "APH": {
       "max_1d_gain_pct": 11.03,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -12.2,
       "drop_date": "2026-01-28",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 79.28
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 83.81
     },
     "APO": {
       "max_1d_gain_pct": 8.11,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -8.57,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 123.58
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 123.53
     },
     "APP": {
       "max_1d_gain_pct": 31.04,
       "gain_date": "2026-11-05",
       "max_1d_drop_pct": -19.68,
       "drop_date": "2026-02-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 408.9
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 427.82
     },
     "APPS": {
       "max_1d_gain_pct": 38.88,
       "gain_date": "2026-05-27",
       "max_1d_drop_pct": -35.84,
       "drop_date": "2026-11-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 6.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 6.91
     },
     "ARKF": {
       "max_1d_gain_pct": 6.12,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -6.11,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 38.88
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 39.96
     },
     "ARKG": {
       "max_1d_gain_pct": 10.46,
       "gain_date": "2026-08-19",
       "max_1d_drop_pct": -10.2,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 43.5
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 44.27
     },
     "ARKK": {
       "max_1d_gain_pct": 8.0,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -8.98,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 71.47
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 73.81
     },
     "ARKQ": {
       "max_1d_gain_pct": 8.3,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -7.76,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 103.1
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 105.9
     },
     "ARKW": {
       "max_1d_gain_pct": 7.4,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -7.71,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 136.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 140.52
     },
     "ARKX": {
       "max_1d_gain_pct": 6.67,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -6.5,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 27.62
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 28.25
     },
     "ARM": {
       "max_1d_gain_pct": 17.36,
       "gain_date": "2026-08-04",
       "max_1d_drop_pct": -14.09,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 171.32
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 179.48
     },
     "ASML": {
       "max_1d_gain_pct": 9.53,
       "gain_date": "2026-06-11",
       "max_1d_drop_pct": -9.33,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 1316.13
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 1332.5
     },
     "ASTS": {
       "max_1d_gain_pct": 21.44,
       "gain_date": "2026-06-29",
       "max_1d_drop_pct": -17.04,
       "drop_date": "2026-07-16",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 28.59
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 29.55
     },
     "AVAV": {
       "max_1d_gain_pct": 18.76,
       "gain_date": "2026-06-30",
       "max_1d_drop_pct": -17.42,
       "drop_date": "2026-03-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 100.26
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 102.93
     },
     "AVGO": {
       "max_1d_gain_pct": 8.78,
       "gain_date": "2026-11-09",
       "max_1d_drop_pct": -12.59,
       "drop_date": "2026-06-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 324.3
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 341.86
     },
     "AXP": {
       "max_1d_gain_pct": 3.98,
       "gain_date": "2026-06-04",
       "max_1d_drop_pct": -7.88,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 315.85
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 314.51
     },
     "AXTI": {
       "max_1d_gain_pct": 29.95,
       "gain_date": "2026-04-16",
       "max_1d_drop_pct": -22.76,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 37.96
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 40.03
     },
     "AZO": {
       "max_1d_gain_pct": 5.12,
       "gain_date": "2026-04-30",
       "max_1d_drop_pct": -8.99,
       "drop_date": "2026-05-26",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 3266.23
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 3220.99
     },
     "BA": {
-      "max_1d_gain_pct": 10.15,
-      "gain_date": "2025-12-02",
+      "max_1d_gain_pct": 8.03,
+      "gain_date": "2026-08-03",
       "max_1d_drop_pct": -10.69,
       "drop_date": "2026-10-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 171.02
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 173.57
     },
     "BABA": {
       "max_1d_gain_pct": 11.05,
       "gain_date": "2026-07-08",
       "max_1d_drop_pct": -8.57,
       "drop_date": "2026-08-21",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 88.03
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 88.55
     },
     "BAC": {
       "max_1d_gain_pct": 3.97,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -5.14,
       "drop_date": "2026-09-14",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 48.64
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 48.7
     },
     "BARK": {
       "max_1d_gain_pct": 25.53,
       "gain_date": "2026-01-12",
       "max_1d_drop_pct": -20.29,
       "drop_date": "2026-03-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 8.32
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 8.1
     },
     "BBY": {
       "max_1d_gain_pct": 15.8,
       "gain_date": "2026-05-28",
       "max_1d_drop_pct": -5.3,
       "drop_date": "2026-08-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 102.75
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 103.59
     },
     "BE": {
       "max_1d_gain_pct": 27.21,
       "gain_date": "2026-04-29",
       "max_1d_drop_pct": -18.49,
       "drop_date": "2026-06-26",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 192.42
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 227.22
     },
     "BETZ": {
       "max_1d_gain_pct": 3.46,
       "gain_date": "2026-03-23",
       "max_1d_drop_pct": -4.19,
       "drop_date": "2026-11-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 15.705
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 15.725
     },
     "BIDU": {
       "max_1d_gain_pct": 15.03,
       "gain_date": "2026-01-02",
       "max_1d_drop_pct": -12.73,
       "drop_date": "2026-08-18",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 64.54
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 65.47
     },
     "BITO": {
       "max_1d_gain_pct": 10.11,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -13.3,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 15.45
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 15.99
     },
     "BKNG": {
       "max_1d_gain_pct": 9.83,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -9.32,
       "drop_date": "2026-02-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 149.9
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 150.78
     },
     "BLK": {
       "max_1d_gain_pct": 6.63,
       "gain_date": "2026-07-15",
       "max_1d_drop_pct": -7.17,
       "drop_date": "2026-03-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 1163.8
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 1166.45
     },
     "BLNK": {
       "max_1d_gain_pct": 25.98,
       "gain_date": "2026-11-06",
       "max_1d_drop_pct": -18.8,
       "drop_date": "2026-11-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 0.237
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 0.245
     },
     "BMNR": {
       "max_1d_gain_pct": 17.64,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -14.29,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 13.46
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 14.21
     },
     "BNTX": {
       "max_1d_gain_pct": 21.96,
       "gain_date": "2026-08-19",
       "max_1d_drop_pct": -17.88,
       "drop_date": "2026-03-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 91.69
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 93.93
     },
     "BOTZ": {
       "max_1d_gain_pct": 7.57,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -6.61,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 31.2
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 31.26
     },
     "BRK-B": {
       "max_1d_gain_pct": 3.95,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -4.91,
       "drop_date": "2026-03-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 574.12
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 573.72
     },
     "BUG": {
       "max_1d_gain_pct": 10.66,
       "gain_date": "2026-09-14",
       "max_1d_drop_pct": -6.73,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 51.06
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 50.4
     },
     "BX": {
       "max_1d_gain_pct": 8.38,
       "gain_date": "2026-10-22",
       "max_1d_drop_pct": -6.23,
       "drop_date": "2026-02-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 121.71
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 120.8
     },
     "C": {
       "max_1d_gain_pct": 6.0,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -5.6,
       "drop_date": "2026-10-13",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 117.12
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 119.09
     },
     "CACI": {
       "max_1d_gain_pct": 21.38,
       "gain_date": "2026-08-06",
       "max_1d_drop_pct": -8.46,
       "drop_date": "2026-02-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 626.76
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 630.48
     },
     "CAT": {
       "max_1d_gain_pct": 9.88,
       "gain_date": "2026-04-30",
       "max_1d_drop_pct": -9.25,
       "drop_date": "2026-10-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 572.28
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 590.01
     },
     "CBOE": {
       "max_1d_gain_pct": 8.95,
       "gain_date": "2026-05-01",
       "max_1d_drop_pct": -9.76,
       "drop_date": "2026-06-01",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 358.65
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 363.92
     },
     "CBRS": {
       "max_1d_gain_pct": 19.88,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -19.61,
       "drop_date": "2026-06-24",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 99.56
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 116.77
     },
     "CCJ": {
       "max_1d_gain_pct": 8.46,
       "gain_date": "2026-04-22",
       "max_1d_drop_pct": -9.28,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 65.64
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 66.53
     },
     "CCL": {
       "max_1d_gain_pct": 13.41,
       "gain_date": "2026-09-29",
       "max_1d_drop_pct": -7.89,
       "drop_date": "2026-03-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 28.64
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 29.88
     },
     "CDNS": {
       "max_1d_gain_pct": 10.46,
       "gain_date": "2026-06-01",
       "max_1d_drop_pct": -9.47,
       "drop_date": "2026-07-17",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 306.92
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 312.13
     },
     "CEG": {
       "max_1d_gain_pct": 12.25,
       "gain_date": "2026-10-06",
       "max_1d_drop_pct": -10.9,
       "drop_date": "2026-03-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 239.7
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 253.43
     },
     "CELH": {
       "max_1d_gain_pct": 16.83,
       "gain_date": "2026-08-07",
       "max_1d_drop_pct": -18.46,
       "drop_date": "2026-08-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 32.16
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 32.61
     },
     "CF": {
       "max_1d_gain_pct": 13.21,
       "gain_date": "2026-03-12",
       "max_1d_drop_pct": -9.65,
       "drop_date": "2026-04-17",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 118.67
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 120.45
     },
     "CHPT": {
       "max_1d_gain_pct": 74.95,
       "gain_date": "2026-09-03",
       "max_1d_drop_pct": -17.82,
       "drop_date": "2026-06-24",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 9.0
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 9.57
     },
     "CHWY": {
       "max_1d_gain_pct": 13.3,
       "gain_date": "2026-03-25",
       "max_1d_drop_pct": -10.83,
       "drop_date": "2026-09-09",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 19.94
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 19.42
     },
     "CIBR": {
       "max_1d_gain_pct": 7.61,
       "gain_date": "2026-08-27",
       "max_1d_drop_pct": -6.52,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 101.2
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 101.31
     },
     "CIEN": {
       "max_1d_gain_pct": 13.85,
       "gain_date": "2026-10-06",
       "max_1d_drop_pct": -15.22,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 276.41
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 296.11
     },
     "CIFR": {
       "max_1d_gain_pct": 28.07,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -19.95,
       "drop_date": "2026-11-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 6.32
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 6.87
     },
     "CL": {
       "max_1d_gain_pct": 5.92,
       "gain_date": "2026-01-30",
       "max_1d_drop_pct": -3.85,
       "drop_date": "2026-06-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 98.7
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 97.12
     },
     "CLOU": {
       "max_1d_gain_pct": 8.69,
       "gain_date": "2026-06-01",
       "max_1d_drop_pct": -5.93,
       "drop_date": "2026-04-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 26.0
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 26.52
     },
     "CLS": {
       "max_1d_gain_pct": 12.12,
       "gain_date": "2026-10-27",
       "max_1d_drop_pct": -16.0,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 220.35
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 230.29
     },
     "CLX": {
       "max_1d_gain_pct": 6.52,
       "gain_date": "2026-08-04",
       "max_1d_drop_pct": -9.67,
       "drop_date": "2026-05-01",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 111.65
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 108.91
     },
     "CMCSA": {
       "max_1d_gain_pct": 7.73,
       "gain_date": "2026-04-23",
       "max_1d_drop_pct": -12.9,
       "drop_date": "2026-04-24",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 25.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 25.35
     },
     "CME": {
       "max_1d_gain_pct": 5.0,
       "gain_date": "2026-07-22",
       "max_1d_drop_pct": -5.77,
       "drop_date": "2026-06-01",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 317.17
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 318.83
     },
     "CMG": {
       "max_1d_gain_pct": 12.5,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -9.72,
       "drop_date": "2026-08-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 37.22
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 38.34
     },
     "COHR": {
       "max_1d_gain_pct": 17.63,
       "gain_date": "2026-06-02",
       "max_1d_drop_pct": -14.24,
       "drop_date": "2026-08-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 242.64
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 265.86
     },
     "COIN": {
       "max_1d_gain_pct": 16.46,
       "gain_date": "2026-02-13",
       "max_1d_drop_pct": -13.34,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 103.91
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 109.59
     },
     "COKE": {
       "max_1d_gain_pct": 5.66,
       "gain_date": "2026-06-05",
       "max_1d_drop_pct": -15.63,
       "drop_date": "2026-05-07",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 217.65
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 214.3
     },
     "COPX": {
       "max_1d_gain_pct": 7.92,
       "gain_date": "2026-03-31",
       "max_1d_drop_pct": -10.62,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 62.43
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 63.3
     },
     "COST": {
       "max_1d_gain_pct": 3.71,
       "gain_date": "2026-01-08",
       "max_1d_drop_pct": -4.21,
       "drop_date": "2026-07-09",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 1079.73
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 1077.0601
     },
     "CRCL": {
       "max_1d_gain_pct": 35.47,
       "gain_date": "2026-02-25",
       "max_1d_drop_pct": -20.11,
       "drop_date": "2026-03-24",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 48.35
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 49.52
     },
     "CRDO": {
       "max_1d_gain_pct": 22.63,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -20.04,
       "drop_date": "2026-09-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 120.43
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 117.02
     },
     "CRM": {
       "max_1d_gain_pct": 22.58,
       "gain_date": "2026-08-27",
       "max_1d_drop_pct": -9.45,
       "drop_date": "2026-11-17",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 193.56
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 194.49
     },
     "CROX": {
       "max_1d_gain_pct": 25.54,
       "gain_date": "2026-10-29",
       "max_1d_drop_pct": -7.38,
       "drop_date": "2026-07-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 160.93
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 162.03
     },
     "CRS": {
       "max_1d_gain_pct": 9.72,
       "gain_date": "2026-11-09",
       "max_1d_drop_pct": -20.62,
       "drop_date": "2026-10-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 274.27
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 289.1
     },
     "CRSP": {
       "max_1d_gain_pct": 12.91,
       "gain_date": "2026-08-19",
       "max_1d_drop_pct": -11.59,
       "drop_date": "2026-04-24",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 43.4
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 45.6
     },
     "CRUS": {
       "max_1d_gain_pct": 8.29,
       "gain_date": "2026-02-04",
       "max_1d_drop_pct": -6.39,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 116.62
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 117.37
     },
     "CRWD": {
       "max_1d_gain_pct": 20.5,
       "gain_date": "2026-08-27",
       "max_1d_drop_pct": -9.88,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 235.24
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 232.97
     },
     "CRWV": {
       "max_1d_gain_pct": 24.71,
       "gain_date": "2026-11-11",
       "max_1d_drop_pct": -18.51,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 47.96
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 51.03
     },
     "CSCO": {
       "max_1d_gain_pct": 13.41,
       "gain_date": "2026-05-14",
       "max_1d_drop_pct": -12.32,
       "drop_date": "2026-02-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 98.13
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 101.68
     },
     "CSIQ": {
       "max_1d_gain_pct": 13.46,
       "gain_date": "2026-05-08",
       "max_1d_drop_pct": -26.94,
       "drop_date": "2026-03-19",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 5.05
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 5.3
     },
     "CVNA": {
       "max_1d_gain_pct": 15.68,
       "gain_date": "2026-10-29",
       "max_1d_drop_pct": -14.17,
       "drop_date": "2026-01-28",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 70.99
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 72.94
     },
     "CVS": {
       "max_1d_gain_pct": 7.65,
       "gain_date": "2026-05-06",
       "max_1d_drop_pct": -14.15,
       "drop_date": "2026-01-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 82.55
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 81.0
     },
     "CVX": {
       "max_1d_gain_pct": 5.1,
       "gain_date": "2026-01-05",
       "max_1d_drop_pct": -4.59,
       "drop_date": "2026-04-01",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 211.99
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 213.61
     },
     "D": {
       "max_1d_gain_pct": 9.44,
       "gain_date": "2026-05-18",
       "max_1d_drop_pct": -3.72,
       "drop_date": "2025-12-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 68.14
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 68.67
     },
     "DAL": {
       "max_1d_gain_pct": 9.39,
       "gain_date": "2026-05-20",
       "max_1d_drop_pct": -6.82,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 83.83
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 83.23
     },
     "DASH": {
       "max_1d_gain_pct": 11.63,
       "gain_date": "2026-06-15",
       "max_1d_drop_pct": -9.4,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 168.12
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 169.16
     },
     "DDOG": {
       "max_1d_gain_pct": 31.33,
       "gain_date": "2026-05-07",
       "max_1d_drop_pct": -19.03,
       "drop_date": "2026-08-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 170.86
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 184.87
     },
     "DE": {
       "max_1d_gain_pct": 11.58,
       "gain_date": "2026-02-19",
       "max_1d_drop_pct": -5.19,
       "drop_date": "2026-05-21",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 658.96
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 653.14
     },
     "DELL": {
       "max_1d_gain_pct": 32.76,
       "gain_date": "2026-05-29",
       "max_1d_drop_pct": -14.89,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 328.4
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 353.01
     },
     "DG": {
       "max_1d_gain_pct": 14.01,
       "gain_date": "2025-12-04",
       "max_1d_drop_pct": -7.64,
       "drop_date": "2026-05-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 137.97
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 134.43
     },
     "DHI": {
       "max_1d_gain_pct": 8.1,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -5.03,
       "drop_date": "2026-11-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 151.72
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 148.16
     },
     "DIOD": {
       "max_1d_gain_pct": 26.42,
       "gain_date": "2026-02-11",
       "max_1d_drop_pct": -13.97,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 83.28
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 90.35
     },
     "DIS": {
       "max_1d_gain_pct": 7.54,
       "gain_date": "2026-05-06",
       "max_1d_drop_pct": -7.4,
       "drop_date": "2026-02-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 128.59
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 130.98
     },
     "DKNG": {
       "max_1d_gain_pct": 11.34,
       "gain_date": "2026-06-09",
       "max_1d_drop_pct": -21.3,
       "drop_date": "2026-11-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 17.83
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 17.7
     },
     "DLTR": {
       "max_1d_gain_pct": 17.87,
       "gain_date": "2026-05-28",
       "max_1d_drop_pct": -6.16,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 147.31
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 142.59
     },
     "DOCN": {
       "max_1d_gain_pct": 40.4,
       "gain_date": "2026-05-05",
       "max_1d_drop_pct": -15.85,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 76.93
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 83.71
     },
     "DOCU": {
       "max_1d_gain_pct": 10.31,
       "gain_date": "2026-08-13",
       "max_1d_drop_pct": -11.4,
       "drop_date": "2026-02-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 77.35
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 77.83
     },
     "DOW": {
       "max_1d_gain_pct": 9.34,
       "gain_date": "2026-03-12",
       "max_1d_drop_pct": -10.82,
       "drop_date": "2026-04-17",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 29.91
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 29.61
     },
     "DPZ": {
       "max_1d_gain_pct": 6.05,
       "gain_date": "2026-07-16",
       "max_1d_drop_pct": -8.84,
       "drop_date": "2026-04-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 349.9
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 351.69
     },
     "DQ": {
       "max_1d_gain_pct": 15.22,
       "gain_date": "2026-04-22",
       "max_1d_drop_pct": -11.85,
       "drop_date": "2026-04-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 9.85
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 9.97
     },
     "DRAM": {
       "max_1d_gain_pct": 18.62,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -17.96,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 40.93
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 42.88
     },
     "DRI": {
       "max_1d_gain_pct": 5.11,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -4.72,
       "drop_date": "2026-01-26",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 244.26
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 243.26
     },
     "DT": {
       "max_1d_gain_pct": 11.27,
       "gain_date": "2026-08-05",
       "max_1d_drop_pct": -14.69,
       "drop_date": "2026-11-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 46.41
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 47.64
     },
     "DUK": {
       "max_1d_gain_pct": 3.92,
       "gain_date": "2026-10-22",
       "max_1d_drop_pct": -2.93,
       "drop_date": "2026-08-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 130.88
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 130.44
     },
     "EBAY": {
       "max_1d_gain_pct": 5.5,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -7.08,
       "drop_date": "2026-02-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 109.39
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 109.0
     },
     "EEM": {
       "max_1d_gain_pct": 7.41,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -6.53,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 59.76
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 60.42
     },
     "EL": {
       "max_1d_gain_pct": 16.3,
       "gain_date": "2026-08-19",
       "max_1d_drop_pct": -19.19,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 114.94
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 116.46
     },
     "ELV": {
       "max_1d_gain_pct": 7.62,
       "gain_date": "2026-07-01",
       "max_1d_drop_pct": -14.33,
       "drop_date": "2026-01-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 390.34
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 376.65
     },
     "ENPH": {
       "max_1d_gain_pct": 38.6,
       "gain_date": "2026-02-04",
       "max_1d_drop_pct": -18.01,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 21.89
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 22.61
     },
     "ENTG": {
       "max_1d_gain_pct": 15.46,
       "gain_date": "2026-08-04",
       "max_1d_drop_pct": -13.12,
       "drop_date": "2026-10-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 146.33
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 155.19
     },
     "EOSE": {
       "max_1d_gain_pct": 29.63,
       "gain_date": "2026-04-09",
       "max_1d_drop_pct": -39.44,
       "drop_date": "2026-02-26",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 1.57
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 1.79
     },
     "EPAM": {
       "max_1d_gain_pct": 20.63,
       "gain_date": "2026-11-05",
       "max_1d_drop_pct": -17.01,
       "drop_date": "2026-02-19",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 164.06
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 163.07
     },
     "EQIX": {
       "max_1d_gain_pct": 10.41,
       "gain_date": "2026-02-12",
       "max_1d_drop_pct": -5.38,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 983.3
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 1009.92
     },
     "ESTC": {
       "max_1d_gain_pct": 19.31,
       "gain_date": "2026-08-28",
       "max_1d_drop_pct": -15.44,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 84.97
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 83.23
     },
     "ETHA": {
       "max_1d_gain_pct": 11.76,
       "gain_date": "2026-02-25",
       "max_1d_drop_pct": -13.95,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 36.81
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 38.09
     },
     "ETN": {
       "max_1d_gain_pct": 8.03,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -9.86,
       "drop_date": "2026-11-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 330.46
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 351.36
     },
     "ETSY": {
       "max_1d_gain_pct": 10.11,
       "gain_date": "2026-04-29",
       "max_1d_drop_pct": -12.24,
       "drop_date": "2026-02-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 78.64
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 81.68
     },
     "EUV": {
       "max_1d_gain_pct": 13.58,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -12.46,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 17.98
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 18.87
     },
     "EWJ": {
       "max_1d_gain_pct": 4.56,
       "gain_date": "2026-04-08",
       "max_1d_drop_pct": -5.97,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 89.93
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 90.89
     },
     "EWY": {
       "max_1d_gain_pct": 11.79,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -14.11,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 144.75
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 149.04
     },
     "EXC": {
       "max_1d_gain_pct": 6.97,
       "gain_date": "2026-02-12",
       "max_1d_drop_pct": -3.27,
       "drop_date": "2026-03-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 45.93
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 45.77
     },
     "EXPE": {
       "max_1d_gain_pct": 13.69,
       "gain_date": "2026-03-05",
       "max_1d_drop_pct": -15.26,
       "drop_date": "2026-02-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 248.7
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 248.66
     },
     "F": {
       "max_1d_gain_pct": 13.18,
       "gain_date": "2026-05-13",
       "max_1d_drop_pct": -7.46,
       "drop_date": "2026-05-15",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 12.31
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 12.32
     },
     "FANG": {
       "max_1d_gain_pct": 5.81,
       "gain_date": "2026-08-10",
       "max_1d_drop_pct": -8.03,
       "drop_date": "2026-09-16",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 182.88
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 186.77
     },
     "FCEL": {
       "max_1d_gain_pct": 37.22,
       "gain_date": "2026-04-29",
       "max_1d_drop_pct": -19.02,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 8.36
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 10.37
     },
     "FCX": {
       "max_1d_gain_pct": 8.09,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -12.62,
       "drop_date": "2026-04-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 50.71
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 52.42
     },
     "FDS": {
       "max_1d_gain_pct": 10.97,
       "gain_date": "2026-06-26",
       "max_1d_drop_pct": -10.51,
       "drop_date": "2026-02-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 321.34
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 322.78
     },
     "FDX": {
       "max_1d_gain_pct": 5.87,
       "gain_date": "2026-06-11",
       "max_1d_drop_pct": -9.11,
       "drop_date": "2026-05-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 316.04
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 322.5
     },
     "FIG": {
       "max_1d_gain_pct": 13.89,
       "gain_date": "2026-02-25",
       "max_1d_drop_pct": -16.67,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 17.07
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 17.46
     },
     "FIGR": {
       "max_1d_gain_pct": 21.67,
       "gain_date": "2026-01-05",
       "max_1d_drop_pct": -25.73,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 26.88
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 27.61
     },
     "FISV": {
       "max_1d_gain_pct": 12.46,
       "gain_date": "2026-11-03",
       "max_1d_drop_pct": -10.91,
       "drop_date": "2026-06-15",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 58.59
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 57.53
     },
     "FLEX": {
       "max_1d_gain_pct": 39.69,
       "gain_date": "2026-05-06",
       "max_1d_drop_pct": -13.61,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 75.27
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 80.89
     },
     "FN": {
       "max_1d_gain_pct": 16.47,
       "gain_date": "2026-08-04",
       "max_1d_drop_pct": -19.38,
       "drop_date": "2026-08-18",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 326.07
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 361.99
     },
     "FORM": {
       "max_1d_gain_pct": 26.28,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -16.0,
       "drop_date": "2026-07-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 80.57
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 81.93
     },
     "FOTO": {
       "max_1d_gain_pct": 13.28,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -14.39,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 13.11
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 14.03
     },
     "FROG": {
       "max_1d_gain_pct": 35.33,
       "gain_date": "2026-11-06",
       "max_1d_drop_pct": -24.94,
       "drop_date": "2026-02-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 116.885
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 113.11
     },
     "FSLR": {
       "max_1d_gain_pct": 10.86,
       "gain_date": "2026-05-28",
       "max_1d_drop_pct": -13.61,
       "drop_date": "2026-02-25",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 147.97
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 155.66
     },
     "FSLY": {
       "max_1d_gain_pct": 72.29,
       "gain_date": "2026-02-12",
       "max_1d_drop_pct": -38.23,
       "drop_date": "2026-05-07",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 17.72
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 17.84
     },
     "FTNT": {
       "max_1d_gain_pct": 20.03,
       "gain_date": "2026-05-07",
       "max_1d_drop_pct": -20.09,
       "drop_date": "2026-10-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 144.42
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 145.5
     },
     "FUBO": {
       "max_1d_gain_pct": 23.54,
       "gain_date": "2026-04-06",
       "max_1d_drop_pct": -22.03,
       "drop_date": "2026-02-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 5.27
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 5.47
     },
     "FUTU": {
       "max_1d_gain_pct": 19.99,
       "gain_date": "2026-05-26",
       "max_1d_drop_pct": -27.53,
       "drop_date": "2026-05-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 91.32
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 93.37
     },
     "GDX": {
       "max_1d_gain_pct": 9.42,
       "gain_date": "2026-08-19",
       "max_1d_drop_pct": -12.76,
       "drop_date": "2026-01-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 77.99
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 78.14
     },
     "GE": {
       "max_1d_gain_pct": 6.74,
       "gain_date": "2026-04-08",
       "max_1d_drop_pct": -7.38,
       "drop_date": "2026-01-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 331.7
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 337.01
     },
     "GEV": {
       "max_1d_gain_pct": 15.62,
       "gain_date": "2025-12-10",
       "max_1d_drop_pct": -10.64,
       "drop_date": "2026-10-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 776.26
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 802.72
     },
     "GFS": {
       "max_1d_gain_pct": 16.32,
       "gain_date": "2026-02-11",
       "max_1d_drop_pct": -10.83,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 38.14
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 40.49
     },
     "GH": {
       "max_1d_gain_pct": 17.09,
       "gain_date": "2026-05-20",
       "max_1d_drop_pct": -9.83,
       "drop_date": "2026-04-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 164.89
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 160.14
     },
     "GILD": {
       "max_1d_gain_pct": 5.82,
       "gain_date": "2026-02-11",
       "max_1d_drop_pct": -3.96,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 175.06
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 174.36
     },
     "GLD": {
       "max_1d_gain_pct": 6.36,
       "gain_date": "2026-02-03",
       "max_1d_drop_pct": -10.27,
       "drop_date": "2026-01-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 332.15
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 330.62
     },
     "GLW": {
       "max_1d_gain_pct": 15.67,
       "gain_date": "2026-06-29",
       "max_1d_drop_pct": -13.7,
       "drop_date": "2026-09-14",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 108.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 118.17
     },
     "GM": {
       "max_1d_gain_pct": 8.75,
       "gain_date": "2026-01-27",
       "max_1d_drop_pct": -6.84,
       "drop_date": "2026-10-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 84.43
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 85.62
     },
     "GNRC": {
       "max_1d_gain_pct": 18.34,
       "gain_date": "2026-09-17",
       "max_1d_drop_pct": -9.54,
       "drop_date": "2026-11-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 219.48
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 230.54
     },
     "GOOGL": {
       "max_1d_gain_pct": 9.96,
       "gain_date": "2026-04-30",
       "max_1d_drop_pct": -12.64,
       "drop_date": "2026-10-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 295.16
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 299.98
     },
     "GRAB": {
       "max_1d_gain_pct": 9.09,
       "gain_date": "2026-11-03",
       "max_1d_drop_pct": -6.69,
       "drop_date": "2026-11-19",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 2.86
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 2.85
     },
     "GRID": {
       "max_1d_gain_pct": 6.12,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -6.31,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 156.36
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 161.2
     },
     "GS": {
       "max_1d_gain_pct": 9.0,
       "gain_date": "2026-07-14",
       "max_1d_drop_pct": -7.47,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 830.53
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 849.02
     },
     "GXC": {
       "max_1d_gain_pct": 4.16,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -3.11,
       "drop_date": "2026-03-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 78.75
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 78.65
     },
     "H": {
       "max_1d_gain_pct": 6.32,
       "gain_date": "2026-10-29",
       "max_1d_drop_pct": -7.09,
       "drop_date": "2026-02-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 186.15
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 190.55
     },
     "HACK": {
       "max_1d_gain_pct": 8.18,
       "gain_date": "2026-08-27",
       "max_1d_drop_pct": -6.88,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 128.47
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 127.66
     },
     "HBMX": {
       "max_1d_gain_pct": 14.49,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -15.12,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 17.0
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 17.67
     },
     "HD": {
       "max_1d_gain_pct": 6.53,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -3.54,
       "drop_date": "2026-05-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 355.29
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 355.28
     },
     "HIMS": {
       "max_1d_gain_pct": 40.79,
       "gain_date": "2026-03-09",
       "max_1d_drop_pct": -16.61,
       "drop_date": "2026-11-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 15.42
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 15.51
     },
     "HLT": {
       "max_1d_gain_pct": 4.98,
       "gain_date": "2026-04-08",
       "max_1d_drop_pct": -3.88,
       "drop_date": "2026-07-13",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 368.85
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 372.75
     },
     "HON": {
       "max_1d_gain_pct": 6.43,
       "gain_date": "2026-06-11",
       "max_1d_drop_pct": -6.46,
       "drop_date": "2026-06-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 228.18
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 233.86
     },
     "HOOD": {
       "max_1d_gain_pct": 16.57,
       "gain_date": "2026-09-03",
       "max_1d_drop_pct": -13.24,
       "drop_date": "2026-04-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 69.31
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 73.83
     },
     "HP": {
       "max_1d_gain_pct": 12.86,
       "gain_date": "2026-08-10",
       "max_1d_drop_pct": -9.65,
       "drop_date": "2026-11-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 36.55
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 36.71
     },
     "HPE": {
       "max_1d_gain_pct": 19.47,
       "gain_date": "2026-06-02",
       "max_1d_drop_pct": -16.31,
       "drop_date": "2026-11-24",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 44.65
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 46.67
     },
     "HROW": {
       "max_1d_gain_pct": 10.83,
       "gain_date": "2025-12-03",
       "max_1d_drop_pct": -27.95,
       "drop_date": "2026-03-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 33.42
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 33.61
     },
     "HSBC": {
       "max_1d_gain_pct": 7.19,
       "gain_date": "2026-02-25",
       "max_1d_drop_pct": -5.7,
       "drop_date": "2026-10-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 82.27
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 83.32
     },
     "HSY": {
       "max_1d_gain_pct": 9.03,
       "gain_date": "2026-02-05",
       "max_1d_drop_pct": -4.7,
       "drop_date": "2026-06-08",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 178.06
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 175.68
     },
     "HUBS": {
       "max_1d_gain_pct": 18.84,
       "gain_date": "2026-06-01",
       "max_1d_drop_pct": -19.1,
       "drop_date": "2026-08-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 198.99
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 200.07
     },
     "HUM": {
       "max_1d_gain_pct": 11.56,
       "gain_date": "2026-10-09",
       "max_1d_drop_pct": -21.13,
       "drop_date": "2026-01-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 413.08
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 410.64
     },
     "HYDR": {
       "max_1d_gain_pct": 13.78,
       "gain_date": "2026-04-29",
       "max_1d_drop_pct": -10.38,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 32.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 35.16
     },
     "IAI": {
       "max_1d_gain_pct": 3.79,
       "gain_date": "2026-09-03",
       "max_1d_drop_pct": -3.91,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 173.56
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 175.5
     },
     "IAT": {
       "max_1d_gain_pct": 3.63,
       "gain_date": "2026-06-04",
       "max_1d_drop_pct": -4.89,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 57.81
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 57.21
     },
     "IBB": {
       "max_1d_gain_pct": 6.58,
       "gain_date": "2026-08-19",
       "max_1d_drop_pct": -5.04,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 220.49
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 219.51
     },
     "IBIT": {
       "max_1d_gain_pct": 9.92,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -13.16,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 32.92
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 34.19
     },
     "IBKR": {
       "max_1d_gain_pct": 7.42,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -7.01,
       "drop_date": "2026-09-01",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 79.05
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 76.0
     },
     "IBM": {
       "max_1d_gain_pct": 12.71,
       "gain_date": "2026-05-29",
       "max_1d_drop_pct": -25.21,
       "drop_date": "2026-07-14",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 245.24
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 246.54
     },
     "ICE": {
       "max_1d_gain_pct": 4.94,
       "gain_date": "2026-07-02",
       "max_1d_drop_pct": -7.78,
       "drop_date": "2026-02-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 178.16
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 178.76
     },
     "ICHR": {
       "max_1d_gain_pct": 32.72,
       "gain_date": "2026-02-10",
       "max_1d_drop_pct": -16.85,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 26.98
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 28.69
     },
     "ICLN": {
       "max_1d_gain_pct": 4.74,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -7.71,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 14.89
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 15.39
     },
     "IDXX": {
       "max_1d_gain_pct": 21.85,
       "gain_date": "2026-11-02",
       "max_1d_drop_pct": -5.02,
       "drop_date": "2026-05-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 709.24
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 709.84
     },
     "IESC": {
       "max_1d_gain_pct": 30.27,
       "gain_date": "2026-07-31",
       "max_1d_drop_pct": -19.87,
       "drop_date": "2026-01-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 191.25
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 204.33
     },
     "IGV": {
       "max_1d_gain_pct": 7.74,
       "gain_date": "2026-08-27",
       "max_1d_drop_pct": -5.83,
       "drop_date": "2026-04-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 98.75
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 99.81
     },
     "IHF": {
       "max_1d_gain_pct": 3.65,
       "gain_date": "2026-04-07",
       "max_1d_drop_pct": -9.64,
       "drop_date": "2026-01-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 56.17
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 55.14
     },
     "IHI": {
       "max_1d_gain_pct": 6.72,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -4.13,
       "drop_date": "2026-07-14",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 57.23
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 56.52
     },
     "INMD": {
       "max_1d_gain_pct": 10.79,
       "gain_date": "2026-06-24",
       "max_1d_drop_pct": -8.82,
       "drop_date": "2026-01-08",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 12.88
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 12.86
     },
     "INOD": {
       "max_1d_gain_pct": 86.0,
       "gain_date": "2026-05-08",
       "max_1d_drop_pct": -25.32,
       "drop_date": "2026-10-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 32.34
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 33.35
     },
     "INTC": {
       "max_1d_gain_pct": 23.6,
       "gain_date": "2026-04-24",
       "max_1d_drop_pct": -28.58,
       "drop_date": "2026-10-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 59.2
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 62.54
     },
     "INTU": {
       "max_1d_gain_pct": 7.04,
       "gain_date": "2026-08-13",
       "max_1d_drop_pct": -20.02,
       "drop_date": "2026-05-21",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 270.54
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 273.72
     },
     "IONQ": {
       "max_1d_gain_pct": 23.42,
       "gain_date": "2026-11-06",
       "max_1d_drop_pct": -13.89,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 26.26
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 27.89
     },
     "IPAY": {
       "max_1d_gain_pct": 3.96,
       "gain_date": "2026-04-13",
       "max_1d_drop_pct": -5.49,
       "drop_date": "2026-02-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 48.62
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 48.66
     },
     "IPO": {
       "max_1d_gain_pct": 8.59,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -8.15,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 45.89
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 46.47
     },
     "IREN": {
       "max_1d_gain_pct": 30.54,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -17.97,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 14.89
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 15.78
     },
     "ISRG": {
       "max_1d_gain_pct": 9.38,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -14.15,
       "drop_date": "2026-07-17",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 428.83
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 416.49
     },
     "ITA": {
       "max_1d_gain_pct": 4.97,
       "gain_date": "2026-06-11",
       "max_1d_drop_pct": -4.0,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 71.19
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 72.13
     },
     "ITB": {
       "max_1d_gain_pct": 7.25,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -3.97,
       "drop_date": "2026-07-08",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 96.26
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 94.8
     },
     "IWM": {
       "max_1d_gain_pct": 3.59,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -4.59,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 273.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 275.52
     },
     "IYT": {
       "max_1d_gain_pct": 3.55,
       "gain_date": "2026-05-06",
       "max_1d_drop_pct": -3.95,
       "drop_date": "2026-05-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 82.49
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 83.63
     },
     "IYZ": {
       "max_1d_gain_pct": 4.91,
       "gain_date": "2026-11-09",
       "max_1d_drop_pct": -5.41,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 38.81
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 39.81
     },
     "JBHT": {
       "max_1d_gain_pct": 8.01,
       "gain_date": "2026-07-16",
       "max_1d_drop_pct": -13.3,
       "drop_date": "2026-09-16",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 232.35
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 239.96
     },
     "JD": {
       "max_1d_gain_pct": 8.3,
       "gain_date": "2026-03-25",
       "max_1d_drop_pct": -7.66,
       "drop_date": "2026-11-17",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 26.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 26.065
     },
     "JEF": {
       "max_1d_gain_pct": 5.87,
       "gain_date": "2026-07-15",
       "max_1d_drop_pct": -13.53,
       "drop_date": "2026-03-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 41.36
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 42.55
     },
     "JETS": {
       "max_1d_gain_pct": 6.7,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -4.59,
       "drop_date": "2026-06-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 28.58
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 28.61
     },
     "JKS": {
       "max_1d_gain_pct": 10.85,
       "gain_date": "2026-04-22",
       "max_1d_drop_pct": -12.44,
       "drop_date": "2026-01-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 7.56
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 7.55
     },
     "JMIA": {
       "max_1d_gain_pct": 16.76,
       "gain_date": "2026-05-07",
       "max_1d_drop_pct": -40.82,
       "drop_date": "2026-11-18",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
       "last_close": 3.13
     },
     "JNJ": {
@@ -2151,620 +2151,620 @@
       "gain_date": "2026-06-26",
       "max_1d_drop_pct": -5.73,
       "drop_date": "2026-10-13",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 270.96
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 265.81
     },
     "JPM": {
       "max_1d_gain_pct": 4.18,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -4.66,
       "drop_date": "2025-12-09",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 322.31
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 324.11
     },
     "KBE": {
       "max_1d_gain_pct": 3.93,
       "gain_date": "2026-01-21",
       "max_1d_drop_pct": -4.95,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 63.74
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 63.38
     },
     "KBWB": {
       "max_1d_gain_pct": 3.75,
       "gain_date": "2026-04-08",
       "max_1d_drop_pct": -4.89,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 85.0
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 85.09
     },
     "KEYS": {
       "max_1d_gain_pct": 23.05,
       "gain_date": "2026-02-24",
       "max_1d_drop_pct": -8.83,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 287.3
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 300.29
     },
     "KHC": {
       "max_1d_gain_pct": 6.77,
       "gain_date": "2026-10-22",
       "max_1d_drop_pct": -5.72,
       "drop_date": "2026-01-21",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 25.35
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 24.81
     },
     "KLAC": {
       "max_1d_gain_pct": 14.96,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -15.24,
       "drop_date": "2026-01-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 145.97
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 152.66
     },
     "KLIC": {
       "max_1d_gain_pct": 19.27,
       "gain_date": "2026-02-05",
       "max_1d_drop_pct": -12.58,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 62.78
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 64.3
     },
     "KMI": {
       "max_1d_gain_pct": 4.2,
       "gain_date": "2026-10-16",
       "max_1d_drop_pct": -4.22,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 31.98
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 32.82
     },
     "KO": {
       "max_1d_gain_pct": 5.0,
       "gain_date": "2026-07-28",
       "max_1d_drop_pct": -3.96,
       "drop_date": "2026-07-17",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 95.94
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 93.98
     },
     "KRE": {
       "max_1d_gain_pct": 4.66,
       "gain_date": "2026-01-21",
       "max_1d_drop_pct": -5.14,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 69.42
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 68.89
     },
     "KRMN": {
       "max_1d_gain_pct": 42.13,
       "gain_date": "2026-11-06",
       "max_1d_drop_pct": -13.64,
       "drop_date": "2026-03-26",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 32.44
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 31.86
     },
     "KWEB": {
       "max_1d_gain_pct": 5.11,
       "gain_date": "2026-01-12",
       "max_1d_drop_pct": -4.54,
       "drop_date": "2026-05-14",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 21.83
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 21.71
     },
     "LCID": {
       "max_1d_gain_pct": 28.79,
       "gain_date": "2026-07-15",
       "max_1d_drop_pct": -16.15,
       "drop_date": "2026-07-14",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 2.75
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 2.83
     },
     "LEN": {
       "max_1d_gain_pct": 8.85,
       "gain_date": "2026-01-09",
       "max_1d_drop_pct": -6.73,
       "drop_date": "2026-10-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 82.28
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 80.26
     },
     "LEU": {
       "max_1d_gain_pct": 17.49,
       "gain_date": "2026-11-06",
       "max_1d_drop_pct": -20.69,
       "drop_date": "2026-02-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 88.33
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 91.72
     },
     "LEVI": {
       "max_1d_gain_pct": 10.65,
       "gain_date": "2026-04-08",
       "max_1d_drop_pct": -4.97,
       "drop_date": "2026-10-07",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 24.27
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 24.56
     },
     "LGN": {
       "max_1d_gain_pct": 16.84,
       "gain_date": "2026-02-20",
       "max_1d_drop_pct": -20.92,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 35.83
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 38.79
     },
     "LI": {
       "max_1d_gain_pct": 11.03,
       "gain_date": "2026-11-25",
       "max_1d_drop_pct": -9.83,
       "drop_date": "2026-05-18",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 12.41
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 12.12
     },
     "LIN": {
       "max_1d_gain_pct": 3.21,
       "gain_date": "2025-12-12",
       "max_1d_drop_pct": -5.95,
       "drop_date": "2026-07-31",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 530.34
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 523.75
     },
     "LIT": {
       "max_1d_gain_pct": 5.49,
       "gain_date": "2026-06-11",
       "max_1d_drop_pct": -6.47,
       "drop_date": "2026-03-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 56.16
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 56.81
     },
     "LITE": {
       "max_1d_gain_pct": 18.2,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -18.68,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 550.74
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 580.35
     },
     "LLY": {
       "max_1d_gain_pct": 10.33,
       "gain_date": "2026-02-04",
       "max_1d_drop_pct": -7.79,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 1394.3199
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 1376.9399
     },
     "LMND": {
       "max_1d_gain_pct": 15.81,
       "gain_date": "2026-03-17",
       "max_1d_drop_pct": -23.72,
       "drop_date": "2026-07-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 41.34
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 41.57
     },
     "LMT": {
       "max_1d_gain_pct": 10.54,
       "gain_date": "2026-07-23",
       "max_1d_drop_pct": -6.88,
       "drop_date": "2026-11-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 610.65
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 599.25
     },
     "LNG": {
       "max_1d_gain_pct": 7.11,
       "gain_date": "2026-10-29",
       "max_1d_drop_pct": -6.15,
       "drop_date": "2026-11-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 311.16
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 320.22
     },
     "LOVE": {
       "max_1d_gain_pct": 21.88,
       "gain_date": "2026-03-26",
       "max_1d_drop_pct": -11.04,
       "drop_date": "2026-09-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 13.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 12.81
     },
     "LOW": {
       "max_1d_gain_pct": 7.5,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -5.59,
       "drop_date": "2026-02-25",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 236.67
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 236.7
     },
     "LRCX": {
       "max_1d_gain_pct": 17.98,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -16.36,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 198.08
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 207.14
     },
     "LSCC": {
       "max_1d_gain_pct": 16.29,
       "gain_date": "2026-02-11",
       "max_1d_drop_pct": -11.37,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 114.41
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 121.81
     },
     "LULU": {
       "max_1d_gain_pct": 9.6,
       "gain_date": "2025-12-12",
       "max_1d_drop_pct": -17.38,
       "drop_date": "2026-09-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 101.06
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 103.89
     },
     "LUV": {
       "max_1d_gain_pct": 18.7,
       "gain_date": "2026-01-29",
       "max_1d_drop_pct": -7.34,
       "drop_date": "2026-03-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 46.51
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 46.27
     },
     "LYTE": {
       "max_1d_gain_pct": 19.98,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -13.84,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 16.11
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 16.64
     },
     "MA": {
       "max_1d_gain_pct": 4.55,
       "gain_date": "2025-12-11",
       "max_1d_drop_pct": -5.77,
       "drop_date": "2026-02-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 663.77
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 661.42
     },
     "MAGS": {
       "max_1d_gain_pct": 7.62,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -5.18,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 67.56
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 68.39
     },
     "MAR": {
       "max_1d_gain_pct": 8.5,
       "gain_date": "2026-02-10",
       "max_1d_drop_pct": -6.97,
       "drop_date": "2026-08-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 420.95
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 427.64
     },
     "MARA": {
       "max_1d_gain_pct": 22.44,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -18.72,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 5.77
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 6.17
     },
     "MCD": {
       "max_1d_gain_pct": 6.53,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -4.81,
       "drop_date": "2026-09-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 278.42
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 271.82
     },
     "MCHP": {
       "max_1d_gain_pct": 13.89,
       "gain_date": "2026-08-07",
       "max_1d_drop_pct": -13.92,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 61.94
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 64.42
     },
     "MCO": {
       "max_1d_gain_pct": 6.51,
       "gain_date": "2026-02-18",
       "max_1d_drop_pct": -8.9,
       "drop_date": "2026-02-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 482.68
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 479.67
     },
     "MDB": {
-      "max_1d_gain_pct": 22.23,
-      "gain_date": "2025-12-02",
+      "max_1d_gain_pct": 20.36,
+      "gain_date": "2026-06-01",
       "max_1d_drop_pct": -22.24,
       "drop_date": "2026-03-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 327.89
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 336.0
     },
     "MELI": {
       "max_1d_gain_pct": 9.67,
       "gain_date": "2026-10-05",
       "max_1d_drop_pct": -12.7,
       "drop_date": "2026-05-08",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 1542.0
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 1551.04
     },
     "META": {
       "max_1d_gain_pct": 11.43,
       "gain_date": "2026-09-21",
       "max_1d_drop_pct": -8.55,
       "drop_date": "2026-04-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 633.47
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 647.97
     },
     "MJ": {
       "max_1d_gain_pct": 42.77,
       "gain_date": "2025-12-12",
       "max_1d_drop_pct": -16.21,
       "drop_date": "2025-12-18",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 19.182
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 19.66
     },
     "MKSI": {
       "max_1d_gain_pct": 13.85,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -11.07,
       "drop_date": "2026-07-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 198.45
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 210.44
     },
     "MMM": {
       "max_1d_gain_pct": 9.55,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -6.96,
       "drop_date": "2026-01-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 190.04
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 190.81
     },
     "MNST": {
       "max_1d_gain_pct": 13.58,
       "gain_date": "2026-05-08",
       "max_1d_drop_pct": -4.97,
       "drop_date": "2026-03-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 42.37
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 42.46
     },
     "MP": {
       "max_1d_gain_pct": 10.0,
       "gain_date": "2026-04-08",
       "max_1d_drop_pct": -11.99,
       "drop_date": "2026-03-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 37.14
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 39.23
     },
     "MPWR": {
       "max_1d_gain_pct": 16.8,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -11.87,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 1315.85
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 1425.77
     },
     "MRK": {
       "max_1d_gain_pct": 12.6,
       "gain_date": "2026-08-19",
       "max_1d_drop_pct": -3.9,
       "drop_date": "2026-11-18",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 142.16
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 141.1
     },
     "MRNA": {
       "max_1d_gain_pct": 176.97,
       "gain_date": "2026-08-19",
       "max_1d_drop_pct": -23.55,
       "drop_date": "2026-08-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 243.8
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 238.53
     },
     "MRVL": {
       "max_1d_gain_pct": 32.52,
       "gain_date": "2026-06-02",
       "max_1d_drop_pct": -16.74,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 144.93
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 153.67
     },
     "MS": {
       "max_1d_gain_pct": 5.78,
       "gain_date": "2026-01-15",
       "max_1d_drop_pct": -6.19,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 172.13
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 174.82
     },
     "MSFT": {
       "max_1d_gain_pct": 15.51,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -9.99,
       "drop_date": "2026-01-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 487.2
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 475.46
     },
     "MSTR": {
       "max_1d_gain_pct": 26.11,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -17.12,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 79.55
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 85.39
     },
     "MU": {
       "max_1d_gain_pct": 19.29,
       "gain_date": "2026-05-26",
       "max_1d_drop_pct": -17.46,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 690.46
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 731.58
     },
     "NASA": {
       "max_1d_gain_pct": 12.8,
       "gain_date": "2026-06-11",
       "max_1d_drop_pct": -10.39,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 19.82
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 20.53
     },
     "NBIS": {
       "max_1d_gain_pct": 34.14,
       "gain_date": "2026-08-12",
       "max_1d_drop_pct": -17.01,
       "drop_date": "2026-07-01",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 95.33
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 103.64
     },
     "NCLD": {
       "max_1d_gain_pct": 17.24,
       "gain_date": "2026-08-12",
       "max_1d_drop_pct": -14.2,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 11.96
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 12.88
     },
     "NCLH": {
       "max_1d_gain_pct": 13.45,
       "gain_date": "2026-10-29",
       "max_1d_drop_pct": -10.53,
       "drop_date": "2026-03-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 17.52
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 19.05
     },
     "NDAQ": {
       "max_1d_gain_pct": 7.47,
       "gain_date": "2026-10-22",
       "max_1d_drop_pct": -9.4,
       "drop_date": "2026-02-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 109.38
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 111.29
     },
     "NEE": {
       "max_1d_gain_pct": 6.94,
       "gain_date": "2026-04-23",
       "max_1d_drop_pct": -4.63,
       "drop_date": "2026-05-18",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 85.0
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 85.73
     },
     "NEM": {
       "max_1d_gain_pct": 9.9,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -11.49,
       "drop_date": "2026-01-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 105.56
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 106.07
     },
     "NET": {
       "max_1d_gain_pct": 11.99,
       "gain_date": "2026-06-01",
       "max_1d_drop_pct": -23.62,
       "drop_date": "2026-05-08",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 331.75
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 332.5
     },
     "NFLX": {
       "max_1d_gain_pct": 13.77,
       "gain_date": "2026-02-27",
       "max_1d_drop_pct": -9.72,
       "drop_date": "2026-04-17",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 61.58
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 61.02
     },
     "NIO": {
       "max_1d_gain_pct": 15.38,
       "gain_date": "2026-03-10",
       "max_1d_drop_pct": -7.89,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 2.89
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 2.68
     },
     "NKE": {
       "max_1d_gain_pct": 5.89,
       "gain_date": "2026-11-24",
       "max_1d_drop_pct": -15.51,
       "drop_date": "2026-04-01",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 36.27
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 35.36
     },
     "NLR": {
       "max_1d_gain_pct": 7.12,
       "gain_date": "2026-01-02",
       "max_1d_drop_pct": -7.19,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 81.99
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 84.24
     },
     "NNDM": {
       "max_1d_gain_pct": 11.56,
       "gain_date": "2026-05-01",
       "max_1d_drop_pct": -16.11,
       "drop_date": "2026-06-15",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
       "last_close": 1.18
     },
     "NOC": {
@@ -2772,540 +2772,540 @@
       "gain_date": "2026-03-02",
       "max_1d_drop_pct": -6.98,
       "drop_date": "2026-04-21",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 558.59
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 554.95
     },
     "NOK": {
       "max_1d_gain_pct": 11.69,
       "gain_date": "2026-05-13",
       "max_1d_drop_pct": -14.81,
       "drop_date": "2026-10-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 7.91
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 8.14
     },
     "NOW": {
       "max_1d_gain_pct": 14.38,
       "gain_date": "2026-05-29",
       "max_1d_drop_pct": -26.95,
       "drop_date": "2026-10-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 90.68
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 90.58
     },
     "NRG": {
       "max_1d_gain_pct": 11.3,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -15.48,
       "drop_date": "2026-08-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 96.1
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 101.53
     },
     "NTR": {
       "max_1d_gain_pct": 7.94,
       "gain_date": "2026-01-14",
       "max_1d_drop_pct": -7.36,
       "drop_date": "2026-05-07",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 67.34
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 68.05
     },
     "NTSK": {
       "max_1d_gain_pct": 15.65,
       "gain_date": "2026-09-14",
       "max_1d_drop_pct": -21.27,
       "drop_date": "2026-03-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 28.64
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 27.69
     },
     "NU": {
       "max_1d_gain_pct": 13.03,
       "gain_date": "2026-10-05",
       "max_1d_drop_pct": -16.95,
       "drop_date": "2026-10-26",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 12.97
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 12.9
     },
     "NVAX": {
       "max_1d_gain_pct": 20.73,
       "gain_date": "2026-01-21",
       "max_1d_drop_pct": -12.22,
       "drop_date": "2026-11-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 8.26
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 8.39
     },
     "NVDA": {
       "max_1d_gain_pct": 31.48,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -14.01,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 152.55
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 156.67
     },
     "NVO": {
       "max_1d_gain_pct": 9.92,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -16.43,
       "drop_date": "2026-02-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 41.14
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 40.78
     },
     "NVT": {
       "max_1d_gain_pct": 11.21,
       "gain_date": "2026-05-01",
       "max_1d_drop_pct": -12.8,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 112.7
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 118.61
     },
     "NXPI": {
       "max_1d_gain_pct": 25.55,
       "gain_date": "2026-04-29",
       "max_1d_drop_pct": -8.15,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 257.75
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 270.27
     },
     "OKLO": {
       "max_1d_gain_pct": 22.66,
       "gain_date": "2026-11-06",
       "max_1d_drop_pct": -15.13,
       "drop_date": "2025-12-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 21.64
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 23.06
     },
     "OKTA": {
       "max_1d_gain_pct": 30.14,
       "gain_date": "2026-05-29",
       "max_1d_drop_pct": -11.22,
       "drop_date": "2026-11-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 216.2
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 206.28
     },
     "ON": {
       "max_1d_gain_pct": 11.25,
       "gain_date": "2026-03-31",
       "max_1d_drop_pct": -23.66,
       "drop_date": "2026-06-26",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 68.29
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 72.42
     },
     "ONDS": {
       "max_1d_gain_pct": 26.52,
       "gain_date": "2026-05-14",
       "max_1d_drop_pct": -14.94,
       "drop_date": "2026-02-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 4.08
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 4.31
     },
     "ONON": {
       "max_1d_gain_pct": 7.58,
       "gain_date": "2026-09-22",
       "max_1d_drop_pct": -20.29,
       "drop_date": "2026-08-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 30.91
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 31.24
     },
     "ONTO": {
       "max_1d_gain_pct": 14.75,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -15.6,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 189.46
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 197.77
     },
     "OPEN": {
       "max_1d_gain_pct": 16.58,
       "gain_date": "2026-10-15",
       "max_1d_drop_pct": -21.79,
       "drop_date": "2026-11-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 1.165
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 1.185
     },
     "OR": {
       "max_1d_gain_pct": 8.03,
       "gain_date": "2026-03-31",
       "max_1d_drop_pct": -13.72,
       "drop_date": "2026-01-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 34.78
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 34.57
     },
     "ORCL": {
       "max_1d_gain_pct": 12.69,
       "gain_date": "2026-04-13",
       "max_1d_drop_pct": -10.83,
       "drop_date": "2025-12-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 110.44
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 109.23
     },
     "ORLY": {
       "max_1d_gain_pct": 8.41,
       "gain_date": "2026-04-30",
       "max_1d_drop_pct": -6.66,
       "drop_date": "2026-07-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 94.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 92.65
     },
     "OSCR": {
       "max_1d_gain_pct": 15.12,
       "gain_date": "2026-06-04",
       "max_1d_drop_pct": -11.86,
       "drop_date": "2026-08-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 27.2
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 25.17
     },
     "OUST": {
       "max_1d_gain_pct": 28.68,
       "gain_date": "2026-06-29",
       "max_1d_drop_pct": -16.96,
       "drop_date": "2026-07-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 29.54
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 33.04
     },
     "OWL": {
       "max_1d_gain_pct": 9.8,
       "gain_date": "2026-04-30",
       "max_1d_drop_pct": -9.76,
       "drop_date": "2026-02-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 9.59
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 9.61
     },
     "OXY": {
       "max_1d_gain_pct": 9.38,
       "gain_date": "2026-02-19",
       "max_1d_drop_pct": -7.11,
       "drop_date": "2026-05-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 55.13
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 55.86
     },
     "PALL": {
       "max_1d_gain_pct": 12.4,
       "gain_date": "2025-12-26",
       "max_1d_drop_pct": -15.68,
       "drop_date": "2026-01-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 16.07
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 16.29
     },
     "PANW": {
       "max_1d_gain_pct": 13.09,
       "gain_date": "2026-09-14",
       "max_1d_drop_pct": -9.59,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 403.96
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 397.57
     },
     "PAYC": {
       "max_1d_gain_pct": 23.55,
       "gain_date": "2026-08-06",
       "max_1d_drop_pct": -6.76,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 239.51
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 237.42
     },
     "PBW": {
       "max_1d_gain_pct": 7.37,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -10.8,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 22.46
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 23.83
     },
     "PDD": {
       "max_1d_gain_pct": 11.04,
       "gain_date": "2026-11-19",
       "max_1d_drop_pct": -10.38,
       "drop_date": "2026-05-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 88.16
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 88.7
     },
     "PEJ": {
       "max_1d_gain_pct": 4.07,
       "gain_date": "2026-04-08",
       "max_1d_drop_pct": -4.23,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 68.26
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 68.5
     },
     "PENN": {
       "max_1d_gain_pct": 16.86,
       "gain_date": "2026-04-23",
       "max_1d_drop_pct": -7.11,
       "drop_date": "2026-02-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 18.68
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 18.5
     },
     "PEP": {
       "max_1d_gain_pct": 4.93,
       "gain_date": "2026-02-03",
       "max_1d_drop_pct": -3.37,
       "drop_date": "2026-05-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 142.19
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 141.28
     },
     "PFE": {
       "max_1d_gain_pct": 3.92,
       "gain_date": "2026-02-04",
       "max_1d_drop_pct": -3.41,
       "drop_date": "2025-12-16",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 28.59
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 28.27
     },
     "PG": {
       "max_1d_gain_pct": 5.58,
       "gain_date": "2026-10-22",
       "max_1d_drop_pct": -3.56,
       "drop_date": "2025-12-08",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 172.96
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 172.02
     },
     "PGR": {
       "max_1d_gain_pct": 4.84,
       "gain_date": "2026-08-19",
       "max_1d_drop_pct": -9.43,
       "drop_date": "2026-07-15",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 231.66
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 226.57
     },
     "PH": {
       "max_1d_gain_pct": 7.31,
       "gain_date": "2026-08-06",
       "max_1d_drop_pct": -6.78,
       "drop_date": "2026-10-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 930.88
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 958.78
     },
     "PICK": {
       "max_1d_gain_pct": 5.7,
       "gain_date": "2026-06-11",
       "max_1d_drop_pct": -7.32,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 50.2
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 50.71
     },
     "PINS": {
       "max_1d_gain_pct": 9.47,
       "gain_date": "2026-11-24",
       "max_1d_drop_pct": -16.83,
       "drop_date": "2026-02-13",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 20.07
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 21.29
     },
     "PL": {
       "max_1d_gain_pct": 35.01,
       "gain_date": "2025-12-11",
       "max_1d_drop_pct": -25.98,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 11.75
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 12.06
     },
     "PLAB": {
       "max_1d_gain_pct": 45.39,
       "gain_date": "2025-12-10",
       "max_1d_drop_pct": -36.42,
       "drop_date": "2026-05-28",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 26.85
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 28.01
     },
     "PLTM": {
       "max_1d_gain_pct": 8.47,
       "gain_date": "2025-12-23",
       "max_1d_drop_pct": -19.02,
       "drop_date": "2026-01-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 12.59
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 12.54
     },
     "PLTR": {
       "max_1d_gain_pct": 29.45,
       "gain_date": "2026-08-04",
       "max_1d_drop_pct": -11.62,
       "drop_date": "2026-02-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 168.39
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 180.55
     },
     "PM": {
       "max_1d_gain_pct": 6.98,
       "gain_date": "2026-04-22",
       "max_1d_drop_pct": -5.22,
       "drop_date": "2026-03-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 182.96
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 179.74
     },
     "POOL": {
       "max_1d_gain_pct": 14.36,
       "gain_date": "2026-10-22",
       "max_1d_drop_pct": -14.48,
       "drop_date": "2026-02-19",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 217.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 214.1
     },
     "POWI": {
       "max_1d_gain_pct": 18.69,
       "gain_date": "2026-05-26",
       "max_1d_drop_pct": -17.01,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 43.47
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 46.05
     },
     "POWL": {
       "max_1d_gain_pct": 16.34,
       "gain_date": "2026-02-04",
       "max_1d_drop_pct": -12.61,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 164.56
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 182.48
     },
     "PRU": {
       "max_1d_gain_pct": 6.58,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -5.99,
       "drop_date": "2026-04-21",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 121.37
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 120.83
     },
     "PSN": {
       "max_1d_gain_pct": 8.27,
       "gain_date": "2026-06-26",
       "max_1d_drop_pct": -35.0,
       "drop_date": "2026-07-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 54.21
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 55.74
     },
     "PTON": {
       "max_1d_gain_pct": 10.23,
       "gain_date": "2026-05-22",
       "max_1d_drop_pct": -25.72,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 5.65
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 5.63
     },
     "PWR": {
       "max_1d_gain_pct": 17.26,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -12.3,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 596.25
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 652.43
     },
     "PYPL": {
       "max_1d_gain_pct": 17.2,
       "gain_date": "2026-07-15",
       "max_1d_drop_pct": -20.31,
       "drop_date": "2026-02-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 59.16
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 59.64
     },
     "PZZA": {
       "max_1d_gain_pct": 19.42,
       "gain_date": "2026-03-11",
       "max_1d_drop_pct": -17.18,
       "drop_date": "2026-08-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 20.48
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 19.07
     },
     "Q": {
       "max_1d_gain_pct": 10.83,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -9.48,
       "drop_date": "2026-10-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 114.61
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 119.78
     },
     "QBTS": {
       "max_1d_gain_pct": 33.37,
       "gain_date": "2026-05-21",
       "max_1d_drop_pct": -14.42,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 8.12
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 8.8
     },
     "QCOM": {
       "max_1d_gain_pct": 15.12,
       "gain_date": "2026-04-30",
       "max_1d_drop_pct": -11.46,
       "drop_date": "2026-05-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 170.73
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 170.67
     },
     "QLYS": {
       "max_1d_gain_pct": 15.06,
       "gain_date": "2026-09-14",
       "max_1d_drop_pct": -13.51,
       "drop_date": "2026-11-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 210.51
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 207.39
     },
     "QNT": {
       "max_1d_gain_pct": 27.97,
       "gain_date": "2026-08-12",
       "max_1d_drop_pct": -12.6,
       "drop_date": "2026-11-19",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 36.95
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 39.21
     },
     "QQQ": {
       "max_1d_gain_pct": 7.0,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -6.49,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 658.15
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 670.01
     },
     "QRVO": {
       "max_1d_gain_pct": 11.69,
@@ -3321,180 +3321,180 @@
       "gain_date": "2026-06-18",
       "max_1d_drop_pct": -15.53,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 3.06
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 3.17
     },
     "QTUM": {
       "max_1d_gain_pct": 8.88,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -8.62,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 123.77
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 127.45
     },
     "QUBT": {
       "max_1d_gain_pct": 20.74,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -14.46,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 5.07
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 5.33
     },
     "RBLX": {
       "max_1d_gain_pct": 14.26,
       "gain_date": "2026-06-29",
       "max_1d_drop_pct": -26.85,
       "drop_date": "2026-07-31",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 56.69
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 58.03
     },
     "RBRK": {
       "max_1d_gain_pct": 22.49,
       "gain_date": "2025-12-05",
-      "max_1d_drop_pct": -13.05,
-      "drop_date": "2026-08-28",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 116.73
+      "max_1d_drop_pct": -13.6,
+      "drop_date": "2026-12-01",
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 100.85
     },
     "RCL": {
       "max_1d_gain_pct": 18.65,
       "gain_date": "2026-01-29",
       "max_1d_drop_pct": -6.99,
       "drop_date": "2026-03-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 320.93
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 331.2
     },
     "RDDT": {
       "max_1d_gain_pct": 13.93,
       "gain_date": "2026-07-01",
       "max_1d_drop_pct": -29.22,
       "drop_date": "2026-10-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 95.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 98.8
     },
     "RDW": {
       "max_1d_gain_pct": 29.56,
       "gain_date": "2026-01-27",
       "max_1d_drop_pct": -19.82,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 6.73
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 7.06
     },
     "REGN": {
       "max_1d_gain_pct": 13.33,
       "gain_date": "2026-10-30",
       "max_1d_drop_pct": -9.82,
       "drop_date": "2026-05-18",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 969.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 977.83
     },
     "REMX": {
       "max_1d_gain_pct": 9.2,
       "gain_date": "2026-06-11",
       "max_1d_drop_pct": -8.67,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 45.91
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 47.99
     },
     "RGEN": {
       "max_1d_gain_pct": 10.9,
       "gain_date": "2026-07-28",
       "max_1d_drop_pct": -8.31,
       "drop_date": "2026-04-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 173.23
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 169.16
     },
     "RGTI": {
       "max_1d_gain_pct": 30.57,
       "gain_date": "2026-05-21",
       "max_1d_drop_pct": -14.4,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 8.91
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 9.92
     },
     "RIOT": {
       "max_1d_gain_pct": 21.27,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -14.71,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 18.83
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 19.89
     },
     "RIVN": {
       "max_1d_gain_pct": 26.64,
       "gain_date": "2026-02-13",
       "max_1d_drop_pct": -18.12,
       "drop_date": "2026-07-07",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 12.24
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 12.46
     },
     "RKLB": {
       "max_1d_gain_pct": 34.22,
       "gain_date": "2026-05-08",
       "max_1d_drop_pct": -14.7,
       "drop_date": "2026-06-01",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 54.27
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 58.19
     },
     "RKT": {
       "max_1d_gain_pct": 10.88,
       "gain_date": "2026-05-08",
       "max_1d_drop_pct": -13.67,
       "drop_date": "2026-01-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 14.61
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 15.07
     },
     "RL": {
       "max_1d_gain_pct": 13.87,
       "gain_date": "2026-05-21",
       "max_1d_drop_pct": -7.35,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 401.72
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 408.0
     },
     "RMBS": {
       "max_1d_gain_pct": 14.38,
       "gain_date": "2026-01-21",
       "max_1d_drop_pct": -21.26,
       "drop_date": "2026-04-28",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 76.15
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 79.14
     },
     "RNG": {
       "max_1d_gain_pct": 34.4,
       "gain_date": "2026-02-20",
       "max_1d_drop_pct": -12.46,
       "drop_date": "2026-02-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 69.84
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 70.4
     },
     "ROK": {
       "max_1d_gain_pct": 8.9,
       "gain_date": "2026-05-05",
       "max_1d_drop_pct": -14.15,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 395.68
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 407.74
     },
     "ROKU": {
       "max_1d_gain_pct": 20.08,
@@ -3510,207 +3510,207 @@
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -2.89,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 217.7
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 218.59
     },
     "RTX": {
       "max_1d_gain_pct": 7.33,
       "gain_date": "2026-07-23",
       "max_1d_drop_pct": -4.4,
       "drop_date": "2026-04-21",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 199.02
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 200.21
     },
     "RUN": {
       "max_1d_gain_pct": 12.57,
       "gain_date": "2026-06-24",
       "max_1d_drop_pct": -35.11,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 6.805
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 7.15
     },
     "S": {
       "max_1d_gain_pct": 14.48,
       "gain_date": "2026-09-14",
       "max_1d_drop_pct": -14.44,
       "drop_date": "2025-12-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 25.89
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 25.97
     },
     "SANM": {
       "max_1d_gain_pct": 14.56,
       "gain_date": "2026-04-28",
       "max_1d_drop_pct": -21.56,
       "drop_date": "2026-01-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 151.45
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 165.77
     },
     "SBUX": {
       "max_1d_gain_pct": 8.45,
       "gain_date": "2026-04-29",
       "max_1d_drop_pct": -5.03,
       "drop_date": "2026-03-18",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 109.26
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 109.47
     },
     "SCCO": {
       "max_1d_gain_pct": 11.74,
       "gain_date": "2026-02-03",
       "max_1d_drop_pct": -10.88,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 145.75
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 148.78
     },
     "SCHW": {
       "max_1d_gain_pct": 4.58,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -7.63,
       "drop_date": "2026-04-16",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 93.82
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 93.5
     },
     "SE": {
       "max_1d_gain_pct": 14.56,
       "gain_date": "2026-08-11",
       "max_1d_drop_pct": -16.53,
       "drop_date": "2026-03-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 70.34
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 69.73
     },
     "SEDG": {
       "max_1d_gain_pct": 22.93,
       "gain_date": "2026-05-15",
       "max_1d_drop_pct": -30.48,
       "drop_date": "2026-08-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 21.04
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 22.07
     },
     "SHLD": {
       "max_1d_gain_pct": 5.27,
       "gain_date": "2026-01-05",
       "max_1d_drop_pct": -5.12,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 60.24
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 60.91
     },
     "SHOP": {
       "max_1d_gain_pct": 16.98,
       "gain_date": "2026-08-05",
       "max_1d_drop_pct": -15.62,
       "drop_date": "2026-05-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 136.86
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 140.88
     },
     "SIL": {
       "max_1d_gain_pct": 9.61,
       "gain_date": "2026-05-06",
       "max_1d_drop_pct": -14.78,
       "drop_date": "2026-01-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 69.85
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 70.2
     },
     "SIMO": {
       "max_1d_gain_pct": 45.8,
       "gain_date": "2026-04-29",
       "max_1d_drop_pct": -16.76,
       "drop_date": "2026-09-14",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 165.47
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 176.24
     },
     "SKHY": {
       "max_1d_gain_pct": 27.29,
       "gain_date": "2026-07-14",
       "max_1d_drop_pct": -13.69,
       "drop_date": "2026-07-16",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 127.46
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 133.98
     },
     "SLV": {
       "max_1d_gain_pct": 9.05,
       "gain_date": "2025-12-26",
       "max_1d_drop_pct": -28.54,
       "drop_date": "2026-01-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 38.8
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 39.02
     },
     "SLX": {
       "max_1d_gain_pct": 5.43,
       "gain_date": "2026-04-08",
       "max_1d_drop_pct": -4.87,
       "drop_date": "2026-03-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 94.12
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 95.27
     },
     "SMCI": {
       "max_1d_gain_pct": 24.54,
       "gain_date": "2026-05-06",
       "max_1d_drop_pct": -33.32,
       "drop_date": "2026-03-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 23.78
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 25.63
     },
     "SMH": {
       "max_1d_gain_pct": 15.03,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -11.21,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 449.22
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 467.13
     },
     "SMR": {
       "max_1d_gain_pct": 18.13,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -15.67,
       "drop_date": "2026-09-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 3.72
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 3.85
     },
     "SMTC": {
       "max_1d_gain_pct": 18.83,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -17.5,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 102.66
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 107.6
     },
     "SN": {
       "max_1d_gain_pct": 8.62,
       "gain_date": "2026-06-09",
       "max_1d_drop_pct": -9.13,
       "drop_date": "2026-09-01",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 235.7
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 240.42
     },
     "SNAP": {
       "max_1d_gain_pct": 14.88,
       "gain_date": "2026-08-04",
       "max_1d_drop_pct": -14.02,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 5.35
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 5.94
     },
     "SNDK": {
       "max_1d_gain_pct": 27.56,
@@ -3726,981 +3726,981 @@
       "gain_date": "2026-05-28",
       "max_1d_drop_pct": -11.83,
       "drop_date": "2026-04-09",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 291.21
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 299.72
     },
     "SNPS": {
       "max_1d_gain_pct": 13.39,
       "gain_date": "2026-08-27",
       "max_1d_drop_pct": -8.61,
       "drop_date": "2026-05-28",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 427.39
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 435.92
     },
     "SO": {
       "max_1d_gain_pct": 4.4,
       "gain_date": "2026-02-19",
       "max_1d_drop_pct": -3.28,
       "drop_date": "2026-06-01",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 94.4
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 94.08
     },
     "SOFI": {
       "max_1d_gain_pct": 13.42,
       "gain_date": "2026-10-27",
       "max_1d_drop_pct": -15.44,
       "drop_date": "2026-04-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 13.48
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 13.85
     },
     "SOLS": {
       "max_1d_gain_pct": 17.48,
       "gain_date": "2026-02-11",
       "max_1d_drop_pct": -15.14,
       "drop_date": "2026-07-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 65.59
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 68.68
     },
     "SOLT": {
       "max_1d_gain_pct": 27.6,
       "gain_date": "2026-02-25",
       "max_1d_drop_pct": -30.93,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 24.82
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 26.9
     },
     "SONY": {
       "max_1d_gain_pct": 6.24,
       "gain_date": "2026-07-27",
       "max_1d_drop_pct": -4.89,
       "drop_date": "2026-03-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 27.81
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 27.12
     },
     "SOXX": {
       "max_1d_gain_pct": 13.63,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -12.15,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 137.91
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 144.86
     },
     "SPCX": {
       "max_1d_gain_pct": 19.6,
       "gain_date": "2026-06-15",
       "max_1d_drop_pct": -16.43,
       "drop_date": "2026-06-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 137.92
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 137.5
     },
     "SPGI": {
       "max_1d_gain_pct": 7.7,
       "gain_date": "2026-07-01",
       "max_1d_drop_pct": -11.27,
       "drop_date": "2026-02-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 462.05
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 460.46
     },
     "SPHB": {
       "max_1d_gain_pct": 9.48,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -8.11,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 129.7
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 135.14
     },
     "SPMO": {
       "max_1d_gain_pct": 5.69,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -7.26,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 126.39
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 129.07
     },
     "SPOT": {
       "max_1d_gain_pct": 14.75,
       "gain_date": "2026-02-10",
       "max_1d_drop_pct": -12.43,
       "drop_date": "2026-04-28",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 622.55
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 625.15
     },
     "SPWR": {
       "max_1d_gain_pct": 4219.59,
       "gain_date": "2026-11-18",
       "max_1d_drop_pct": -39.96,
       "drop_date": "2026-07-28",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 1.74
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 1.98
     },
     "SPY": {
       "max_1d_gain_pct": 4.71,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -4.41,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 732.92
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 739.05
     },
     "STM": {
       "max_1d_gain_pct": 15.2,
       "gain_date": "2026-06-02",
       "max_1d_drop_pct": -18.67,
       "drop_date": "2026-07-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 41.67
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 43.48
     },
     "STX": {
       "max_1d_gain_pct": 19.14,
       "gain_date": "2026-01-28",
       "max_1d_drop_pct": -16.25,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 563.59
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 593.65
     },
     "SWKS": {
       "max_1d_gain_pct": 13.55,
       "gain_date": "2026-09-15",
       "max_1d_drop_pct": -10.46,
       "drop_date": "2026-05-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 85.12
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 84.35
     },
     "TAN": {
       "max_1d_gain_pct": 5.65,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -9.07,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 37.22
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 38.8
     },
     "TDOC": {
       "max_1d_gain_pct": 26.89,
       "gain_date": "2026-10-29",
       "max_1d_drop_pct": -28.32,
       "drop_date": "2026-07-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 8.0
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 7.7
     },
     "TEAM": {
       "max_1d_gain_pct": 35.31,
       "gain_date": "2026-08-07",
       "max_1d_drop_pct": -16.15,
       "drop_date": "2026-11-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 144.98
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 146.13
     },
     "TEM": {
       "max_1d_gain_pct": 24.09,
       "gain_date": "2026-08-19",
       "max_1d_drop_pct": -13.85,
       "drop_date": "2026-10-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 59.87
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 61.83
     },
     "TENB": {
       "max_1d_gain_pct": 16.51,
       "gain_date": "2026-09-14",
       "max_1d_drop_pct": -11.85,
       "drop_date": "2026-02-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 48.89
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 48.54
     },
     "TER": {
       "max_1d_gain_pct": 14.43,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -19.41,
       "drop_date": "2026-04-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 236.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 248.67
     },
     "TGT": {
       "max_1d_gain_pct": 6.74,
       "gain_date": "2026-03-03",
       "max_1d_drop_pct": -5.44,
       "drop_date": "2026-05-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 170.99
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 171.28
     },
     "TIGR": {
       "max_1d_gain_pct": 14.91,
       "gain_date": "2026-05-26",
       "max_1d_drop_pct": -25.34,
       "drop_date": "2026-05-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 4.41
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 4.39
     },
     "TLN": {
       "max_1d_gain_pct": 12.43,
       "gain_date": "2026-10-06",
       "max_1d_drop_pct": -11.31,
       "drop_date": "2026-01-16",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 372.4
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 381.36
     },
     "TLT": {
       "max_1d_gain_pct": 1.87,
       "gain_date": "2026-10-22",
-      "max_1d_drop_pct": -1.9,
-      "drop_date": "2026-03-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 81.51
+      "max_1d_drop_pct": -2.0,
+      "drop_date": "2026-12-01",
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 79.88
     },
     "TMO": {
       "max_1d_gain_pct": 8.71,
       "gain_date": "2026-07-23",
       "max_1d_drop_pct": -9.2,
       "drop_date": "2026-04-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 687.9
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 676.96
     },
     "TQQQ": {
       "max_1d_gain_pct": 19.17,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -18.91,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 50.37
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 53.13
     },
     "TRIP": {
       "max_1d_gain_pct": 10.1,
       "gain_date": "2026-11-30",
       "max_1d_drop_pct": -27.65,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 8.07
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 7.99
     },
     "TRMB": {
       "max_1d_gain_pct": 5.95,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -17.31,
       "drop_date": "2026-11-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 54.87
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 55.53
     },
     "TRV": {
       "max_1d_gain_pct": 9.22,
       "gain_date": "2026-07-17",
       "max_1d_drop_pct": -3.35,
       "drop_date": "2026-07-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 403.64
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 400.06
     },
     "TSEM": {
       "max_1d_gain_pct": 22.61,
       "gain_date": "2026-05-13",
       "max_1d_drop_pct": -11.97,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 133.69
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 148.43
     },
     "TSLA": {
       "max_1d_gain_pct": 11.46,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -14.52,
       "drop_date": "2026-07-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 413.73
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 424.46
     },
     "TSM": {
       "max_1d_gain_pct": 14.08,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -10.78,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 365.37
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 378.32
     },
     "TTD": {
       "max_1d_gain_pct": 18.36,
       "gain_date": "2026-03-05",
       "max_1d_drop_pct": -21.9,
       "drop_date": "2026-08-07",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 14.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 14.79
     },
     "TTMI": {
       "max_1d_gain_pct": 19.71,
       "gain_date": "2026-01-13",
       "max_1d_drop_pct": -27.67,
       "drop_date": "2026-10-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 67.03
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 73.07
     },
     "TWLO": {
       "max_1d_gain_pct": 24.89,
       "gain_date": "2026-08-07",
       "max_1d_drop_pct": -15.24,
       "drop_date": "2026-10-30",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 187.48
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 191.81
     },
     "TWST": {
       "max_1d_gain_pct": 22.64,
       "gain_date": "2026-08-19",
       "max_1d_drop_pct": -18.55,
       "drop_date": "2026-10-06",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 116.55
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 115.06
     },
     "TXN": {
       "max_1d_gain_pct": 19.43,
       "gain_date": "2026-04-23",
       "max_1d_drop_pct": -11.25,
       "drop_date": "2026-11-24",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 284.44
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 295.0
     },
     "U": {
       "max_1d_gain_pct": 15.05,
       "gain_date": "2026-08-06",
       "max_1d_drop_pct": -26.32,
       "drop_date": "2026-02-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 51.32
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 53.61
     },
     "UAL": {
       "max_1d_gain_pct": 9.99,
       "gain_date": "2026-05-20",
       "max_1d_drop_pct": -8.7,
       "drop_date": "2026-02-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 106.79
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 107.18
     },
     "UBER": {
       "max_1d_gain_pct": 8.53,
       "gain_date": "2026-05-06",
       "max_1d_drop_pct": -5.51,
       "drop_date": "2025-12-10",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 65.84
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 65.96
     },
     "UBS": {
       "max_1d_gain_pct": 6.54,
       "gain_date": "2026-03-31",
       "max_1d_drop_pct": -5.92,
       "drop_date": "2026-02-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 45.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 45.79
     },
     "UFO": {
       "max_1d_gain_pct": 8.9,
       "gain_date": "2026-06-11",
       "max_1d_drop_pct": -7.8,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 39.55
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 40.23
     },
     "ULTA": {
       "max_1d_gain_pct": 12.65,
       "gain_date": "2025-12-05",
       "max_1d_drop_pct": -14.24,
       "drop_date": "2026-03-13",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 649.79
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 644.64
     },
     "UMC": {
       "max_1d_gain_pct": 19.52,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -16.69,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 13.8
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 14.62
     },
     "UNH": {
       "max_1d_gain_pct": 9.37,
       "gain_date": "2026-04-07",
       "max_1d_drop_pct": -19.61,
       "drop_date": "2026-01-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 355.13
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 350.6
     },
     "UNP": {
       "max_1d_gain_pct": 8.77,
       "gain_date": "2026-04-23",
       "max_1d_drop_pct": -4.43,
       "drop_date": "2026-05-28",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 299.06
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 302.67
     },
     "UPS": {
       "max_1d_gain_pct": 5.75,
       "gain_date": "2026-10-27",
       "max_1d_drop_pct": -10.47,
       "drop_date": "2026-05-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 113.57
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 115.3
     },
     "UPST": {
       "max_1d_gain_pct": 12.97,
       "gain_date": "2026-04-15",
       "max_1d_drop_pct": -15.04,
       "drop_date": "2026-02-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 17.44
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 17.57
     },
     "URA": {
       "max_1d_gain_pct": 7.79,
       "gain_date": "2026-01-02",
       "max_1d_drop_pct": -9.88,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 29.84
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 30.49
     },
     "USAR": {
       "max_1d_gain_pct": 24.68,
       "gain_date": "2025-12-04",
       "max_1d_drop_pct": -17.08,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 6.75
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 7.29
     },
     "USO": {
       "max_1d_gain_pct": 12.94,
       "gain_date": "2026-03-06",
       "max_1d_drop_pct": -9.78,
       "drop_date": "2026-04-08",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 137.47
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 143.55
     },
     "V": {
       "max_1d_gain_pct": 8.26,
       "gain_date": "2026-04-29",
       "max_1d_drop_pct": -4.5,
       "drop_date": "2026-02-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 428.75
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 424.97
     },
     "VEEV": {
       "max_1d_gain_pct": 15.2,
       "gain_date": "2026-08-27",
       "max_1d_drop_pct": -6.17,
       "drop_date": "2026-02-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 264.85
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 265.71
     },
     "VICR": {
       "max_1d_gain_pct": 24.24,
       "gain_date": "2026-05-26",
       "max_1d_drop_pct": -19.21,
       "drop_date": "2026-07-02",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 138.35
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 146.55
     },
     "VLO": {
       "max_1d_gain_pct": 9.23,
       "gain_date": "2026-01-05",
       "max_1d_drop_pct": -9.24,
       "drop_date": "2026-10-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 339.65
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 351.43
     },
     "VPG": {
       "max_1d_gain_pct": 28.48,
       "gain_date": "2026-05-12",
       "max_1d_drop_pct": -27.17,
       "drop_date": "2026-08-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 50.21
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 53.75
     },
     "VRT": {
       "max_1d_gain_pct": 24.49,
       "gain_date": "2026-02-11",
       "max_1d_drop_pct": -17.26,
       "drop_date": "2026-07-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 187.74
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 202.65
     },
     "VRTX": {
       "max_1d_gain_pct": 8.31,
       "gain_date": "2026-03-10",
       "max_1d_drop_pct": -5.24,
       "drop_date": "2026-11-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 517.73
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 519.73
     },
     "VST": {
       "max_1d_gain_pct": 10.77,
       "gain_date": "2026-10-06",
       "max_1d_drop_pct": -13.83,
       "drop_date": "2026-11-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 126.87
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 131.01
     },
     "VSXY": {
       "max_1d_gain_pct": 47.44,
       "gain_date": "2026-06-02",
       "max_1d_drop_pct": -13.17,
       "drop_date": "2026-09-03",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 103.08
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 99.06
     },
     "VTV": {
       "max_1d_gain_pct": 2.23,
       "gain_date": "2026-04-08",
       "max_1d_drop_pct": -3.07,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 223.3
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 223.84
     },
     "VUG": {
       "max_1d_gain_pct": 6.82,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -5.47,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 81.87
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 83.01
     },
     "VZ": {
       "max_1d_gain_pct": 11.83,
       "gain_date": "2026-01-30",
       "max_1d_drop_pct": -8.75,
       "drop_date": "2026-10-09",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 47.25
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 46.8
     },
     "WDAY": {
       "max_1d_gain_pct": 17.78,
       "gain_date": "2026-08-13",
       "max_1d_drop_pct": -9.42,
       "drop_date": "2026-04-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 177.6
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 173.2
     },
     "WDC": {
       "max_1d_gain_pct": 16.77,
       "gain_date": "2026-01-06",
       "max_1d_drop_pct": -17.35,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 321.63
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 337.22
     },
     "WEN": {
       "max_1d_gain_pct": 25.56,
       "gain_date": "2026-06-24",
       "max_1d_drop_pct": -13.5,
       "drop_date": "2026-08-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 9.18
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 9.19
     },
     "WFC": {
       "max_1d_gain_pct": 3.99,
       "gain_date": "2026-07-01",
       "max_1d_drop_pct": -5.7,
       "drop_date": "2026-04-14",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 81.39
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 81.49
     },
     "WGMI": {
       "max_1d_gain_pct": 22.1,
       "gain_date": "2026-07-30",
       "max_1d_drop_pct": -14.35,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 23.32
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 25.345
     },
     "WM": {
       "max_1d_gain_pct": 4.15,
       "gain_date": "2026-10-22",
       "max_1d_drop_pct": -4.52,
       "drop_date": "2026-10-28",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 245.1
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 242.16
     },
     "WMB": {
       "max_1d_gain_pct": 4.68,
       "gain_date": "2026-08-26",
       "max_1d_drop_pct": -6.36,
       "drop_date": "2026-11-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 67.66
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 70.44
     },
     "WMT": {
       "max_1d_gain_pct": 4.13,
       "gain_date": "2026-02-02",
       "max_1d_drop_pct": -9.15,
       "drop_date": "2026-08-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 130.03
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 127.35
     },
     "WOLF": {
       "max_1d_gain_pct": 24.48,
       "gain_date": "2026-05-01",
       "max_1d_drop_pct": -17.89,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 19.68
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 22.29
     },
     "WULF": {
       "max_1d_gain_pct": 19.88,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -14.94,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 11.91
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 12.75
     },
     "XAR": {
       "max_1d_gain_pct": 6.62,
       "gain_date": "2026-06-11",
       "max_1d_drop_pct": -5.08,
       "drop_date": "2026-07-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 223.88
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 227.62
     },
     "XBI": {
       "max_1d_gain_pct": 7.53,
       "gain_date": "2026-03-31",
       "max_1d_drop_pct": -6.73,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 160.26
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 160.36
     },
     "XEL": {
       "max_1d_gain_pct": 5.24,
       "gain_date": "2026-04-30",
       "max_1d_drop_pct": -3.89,
       "drop_date": "2026-06-01",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 80.78
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 81.12
     },
     "XHB": {
       "max_1d_gain_pct": 5.62,
       "gain_date": "2026-06-24",
       "max_1d_drop_pct": -4.52,
       "drop_date": "2026-07-29",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 102.75
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 102.08
     },
     "XLB": {
       "max_1d_gain_pct": 3.33,
       "gain_date": "2026-04-08",
       "max_1d_drop_pct": -2.91,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 51.84
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 51.7
     },
     "XLC": {
       "max_1d_gain_pct": 3.9,
       "gain_date": "2026-09-21",
       "max_1d_drop_pct": -3.5,
       "drop_date": "2026-07-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 109.26
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 110.89
     },
     "XLE": {
       "max_1d_gain_pct": 4.66,
       "gain_date": "2026-08-10",
       "max_1d_drop_pct": -4.74,
       "drop_date": "2026-11-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 62.22
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 63.09
     },
     "XLF": {
       "max_1d_gain_pct": 3.51,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -3.35,
       "drop_date": "2026-02-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 56.87
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 56.84
     },
     "XLI": {
       "max_1d_gain_pct": 3.9,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -4.12,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 166.95
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 170.02
     },
     "XLK": {
       "max_1d_gain_pct": 8.97,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -8.0,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 161.85
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 165.54
     },
     "XLP": {
       "max_1d_gain_pct": 3.36,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -2.43,
       "drop_date": "2026-03-18",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 91.21
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 90.52
     },
     "XLRE": {
       "max_1d_gain_pct": 3.32,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -3.17,
       "drop_date": "2026-03-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 43.69
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 43.56
     },
     "XLU": {
       "max_1d_gain_pct": 2.98,
       "gain_date": "2026-10-06",
       "max_1d_drop_pct": -4.06,
       "drop_date": "2026-03-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 43.56
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 43.89
     },
     "XLV": {
       "max_1d_gain_pct": 3.51,
       "gain_date": "2026-08-19",
       "max_1d_drop_pct": -2.52,
       "drop_date": "2026-09-08",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 183.3
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 180.79
     },
     "XLY": {
       "max_1d_gain_pct": 4.26,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -4.61,
       "drop_date": "2026-07-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 120.29
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 121.41
     },
     "XMAG": {
       "max_1d_gain_pct": 2.98,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -4.29,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 25.08
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 25.326
     },
     "XME": {
       "max_1d_gain_pct": 5.93,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -7.81,
       "drop_date": "2026-06-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 89.05
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 90.84
     },
     "XOM": {
       "max_1d_gain_pct": 4.41,
       "gain_date": "2026-08-10",
       "max_1d_drop_pct": -5.23,
       "drop_date": "2026-04-01",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 161.5
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 162.11
     },
     "XOP": {
       "max_1d_gain_pct": 5.73,
       "gain_date": "2026-08-10",
       "max_1d_drop_pct": -6.39,
       "drop_date": "2026-11-04",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 171.99
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 175.19
     },
     "XPEV": {
       "max_1d_gain_pct": 8.44,
       "gain_date": "2026-01-12",
       "max_1d_drop_pct": -13.86,
       "drop_date": "2026-11-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 8.89
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 8.81
     },
     "XRT": {
       "max_1d_gain_pct": 5.54,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -3.61,
       "drop_date": "2026-05-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 89.24
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 88.55
     },
     "XTL": {
       "max_1d_gain_pct": 5.96,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -7.84,
       "drop_date": "2026-11-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 181.43
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 186.16
     },
     "XTN": {
       "max_1d_gain_pct": 4.29,
       "gain_date": "2026-02-02",
       "max_1d_drop_pct": -6.86,
       "drop_date": "2026-04-22",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 101.52
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 103.33
     },
     "XXRP": {
       "max_1d_gain_pct": 43.66,
       "gain_date": "2026-02-06",
       "max_1d_drop_pct": -45.23,
       "drop_date": "2026-02-05",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 12.15
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 13.06
     },
     "XYZ": {
       "max_1d_gain_pct": 16.82,
       "gain_date": "2026-02-27",
       "max_1d_drop_pct": -8.77,
       "drop_date": "2026-02-12",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 77.04
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 79.51
     },
     "YUM": {
       "max_1d_gain_pct": 5.92,
       "gain_date": "2026-11-04",
       "max_1d_drop_pct": -4.41,
       "drop_date": "2026-01-20",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 164.62
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 163.28
     },
     "Z": {
       "max_1d_gain_pct": 11.05,
       "gain_date": "2026-10-15",
       "max_1d_drop_pct": -16.54,
       "drop_date": "2026-02-11",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 29.29
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 29.48
     },
     "ZBRA": {
       "max_1d_gain_pct": 26.47,
       "gain_date": "2026-08-04",
       "max_1d_drop_pct": -9.43,
       "drop_date": "2026-02-23",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 329.66
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 330.95
     },
     "ZETA": {
       "max_1d_gain_pct": 13.43,
       "gain_date": "2026-05-29",
       "max_1d_drop_pct": -9.51,
       "drop_date": "2026-03-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 34.35
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 36.64
     },
     "ZIM": {
       "max_1d_gain_pct": 25.45,
       "gain_date": "2026-02-17",
       "max_1d_drop_pct": -7.31,
       "drop_date": "2026-01-13",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 29.53
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 30.51
     },
     "ZM": {
       "max_1d_gain_pct": 11.28,
       "gain_date": "2026-01-26",
       "max_1d_drop_pct": -11.58,
       "drop_date": "2026-02-26",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 87.99
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 90.52
     },
     "ZS": {
       "max_1d_gain_pct": 17.67,
       "gain_date": "2026-11-23",
       "max_1d_drop_pct": -31.52,
       "drop_date": "2026-05-27",
-      "window_start": "2025-12-01",
-      "last_close_date": "2026-11-30",
-      "last_close": 260.46
+      "window_start": "2025-12-02",
+      "last_close_date": "2026-12-01",
+      "last_close": 257.89
     }
   }
 }
