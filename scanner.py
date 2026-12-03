@@ -141,7 +141,7 @@ TELEGRAM_MAX_CHARS = 4000
 # Alert is sent as ONE picture. While validating the picture, also send the
 # old text messages. Set to False to send the picture only.
 # (If the picture fails, the text is always sent as a fallback.)
-ALSO_SEND_TEXT = True
+ALSO_SEND_TEXT = False
 
 # Download retry behaviour for tickers that failed in the parallel batch.
 DOWNLOAD_RETRY_ROUNDS = 2
