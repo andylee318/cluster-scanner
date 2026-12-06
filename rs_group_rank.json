@@ -1,4 +1,4 @@
-{"schema":1,"table":"industry_rs","source":"my-rs-screener main Industry RS table (above the RS Quadrant Map)","top_n":5,"updated_at":"2026-12-06T07:14:01+08:00","latest":"2026-12-04","days":{
+{"schema":1,"table":"industry_rs","source":"my-rs-screener main Industry RS table (above the RS Quadrant Map)","top_n":5,"updated_at":"2026-12-06T17:49:25+08:00","latest":"2026-12-04","days":{
 "2026-12-04":{"groups_total":165,"quality":{"nan_today":16,"tickers":1561,"nan_pct":1.02,"benchmark_ok":true,"groups_missing":0,"missing_groups":[]},"groups":[
 {"rank":1,"name":"COML SVCS-ADVRTSNG","rs":99.0,"stage":2,"tickers":[["OMC",99],["MGNI",99],["DJT",null],["TTD",null],["PUBM",null]]},
 {"rank":2,"name":"TRNSPRT-AIR FREIGHT","rs":99.0,"stage":2,"tickers":[["UPS",99],["FDX",99]]},
@@ -59,7 +59,7 @@
 {"rank":57,"name":"CMPTR SFTWR-MDCL","rs":85.0,"stage":2,"tickers":[["HQY",88],["APP",82]]},
 {"rank":58,"name":"3D Printing","rs":85.0,"stage":3,"tickers":[["XMTR",85],["VELO",null],["DDD",null],["PRLB",null],["MTLS",null],["SSYS",null],["NNDM",null]]},
 {"rank":59,"name":"TRNSPRT-EQP MFG","rs":84.4,"stage":2,"tickers":[["WAB",99],["HOG",90],["TEX",84],["OSK",75],["TRN",74],["ALG",62]]},
-{"rank":60,"name":"ELEC-SEMICON FBLSS","rs":83.8,"stage":4,"tickers":[["LSCC",99],["PI",81],["NXPI",80],["SYNA",80],["SWKS",79],["MPWR",71],["SLAB",62],["DIOD",48],["QCOM",42],["CRUS",42],["ADI",35],["MTSI",27],["ALGM",27],["AVGO",25],["MCHP",25],["IPGP",25],["AMD",24],["RMBS",23],["ON",21],["POWI",21],["SITM",20],["SMTC",19],["MRVL",17],["SIMO",16],["WOLF",15],["CBRS",15],["ALAB",13],["SMH",11],["NVDA",7],["ARM",1],["CRDO",1],["AMBA",1]]},
+{"rank":60,"name":"ELEC-SEMICON FBLSS","rs":83.8,"stage":3,"tickers":[["LSCC",99],["PI",81],["NXPI",80],["SYNA",80],["SWKS",79],["MPWR",71],["SLAB",62],["DIOD",48],["QCOM",42],["CRUS",42],["ADI",35],["MTSI",27],["ALGM",27],["AVGO",25],["MCHP",25],["IPGP",25],["AMD",24],["RMBS",23],["ON",21],["POWI",21],["SMTC",19],["MRVL",17],["SIMO",16],["WOLF",15],["CBRS",15],["ALAB",13],["SMH",11],["NVDA",7],["ARM",1],["CRDO",1],["AMBA",1],["SITM",null]]},
 {"rank":61,"name":"AUTO MANUFACTURERS","rs":83.5,"stage":2,"tickers":[["TSLA",92],["GM",75],["F",null],["RIVN",null]]},
 {"rank":62,"name":"INSRNCE-DIVRSIFIED","rs":82.8,"stage":2,"tickers":[["KNSL",89],["MET",84],["CINF",81],["CNO",81],["RGA",79],["BWIN",77],["KIE",74],["RLI",74],["AFL",71],["PGR",70],["HIG",65],["AXS",65],["ACGL",64],["CNA",61],["WTM",49],["UNM",46],["GL",20],["LMND",18],["ACT",null],["FG",null]]},
 {"rank":63,"name":"BLDG-WOOD PRDS","rs":82.7,"stage":2,"tickers":[["LPX",98],["TREX",83],["UFPI",67]]},
