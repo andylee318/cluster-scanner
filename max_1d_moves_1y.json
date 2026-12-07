@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:01:20Z",
+  "generated_at": "2026-12-07T15:02:01Z",
   "window_days": 365,
   "as_of": "2026-12-04",
   "source": "yfinance daily auto-adjusted close",
@@ -3085,8 +3085,8 @@
     "PG": {
       "max_1d_gain_pct": 5.58,
       "gain_date": "2026-10-22",
-      "max_1d_drop_pct": -3.56,
-      "drop_date": "2025-12-08",
+      "max_1d_drop_pct": -3.15,
+      "drop_date": "2026-03-18",
       "window_start": "2025-12-05",
       "last_close_date": "2026-12-04",
       "last_close": 175.88
