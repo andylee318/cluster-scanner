@@ -6,4 +6,3 @@ FDS
 LEN
 MU
 NKE
-ORCL
