@@ -3,6 +3,5 @@ CCL
 DRI
 FCEL
 FDS
-LEN
 MU
 NKE
