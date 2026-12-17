@@ -1,7 +1,2 @@
-ACN
 CCL
 DRI
-FCEL
-FDS
-MU
-NKE
