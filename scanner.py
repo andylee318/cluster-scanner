@@ -74,7 +74,7 @@ import pandas as pd
 import numpy as np
 import yfinance as yf
 
-from config import INDUSTRIES, KNOWN_STOCKS
+from config import INDUSTRIES, KNOWN_STOCKS, MAX_MOVES_ONLY_STOCKS
 from telegram_card import send_telegram_image
 
 # ------------------------------------------------------------------------
@@ -689,13 +689,17 @@ def main():
         sys.exit(1)
 
     all_tickers = sorted(set(KNOWN_STOCKS))
+    # Only ever passed to update_max_moves_file() — never to the scan below.
+    max_moves_only = sorted(set(MAX_MOVES_ONLY_STOCKS) - set(KNOWN_STOCKS))
 
     if not is_market_open_now():
         # Outside market hours: skip the Telegram scan, but still refresh the
         # 1Y max-move file (this is the run that picks up the day's final bar).
         print("Market closed right now (ET) — skipping scan, updating 1Y max-move file only.")
         print(f"Downloading {RECORD_LOOKBACK_PERIOD} history for 1Y max-move update...")
-        update_max_moves_file(download_data(all_tickers, period=RECORD_LOOKBACK_PERIOD))
+        update_max_moves_file(
+            download_data(all_tickers + max_moves_only, period=RECORD_LOOKBACK_PERIOD)
+        )
         return
 
     print(f"Downloading data for {len(all_tickers)} tickers...")
@@ -710,8 +714,11 @@ def main():
     record_dfs = download_data(all_tickers, period=RECORD_LOOKBACK_PERIOD)
     print(f"Got record-lookback data for {len(record_dfs)} tickers.")
 
-    # Keep max_1d_moves_1y.json current (completed bars only).
-    update_max_moves_file(record_dfs)
+    # Keep max_1d_moves_1y.json current (completed bars only). The extra
+    # stocks stay out of record_dfs so they can't reach any section below.
+    print(f"Downloading {RECORD_LOOKBACK_PERIOD} history for {len(max_moves_only)} max-move-only tickers...")
+    extra_dfs = download_data(max_moves_only, period=RECORD_LOOKBACK_PERIOD)
+    update_max_moves_file({**record_dfs, **extra_dfs})
 
     # Liquidity gate for every section below: price $20..$3000 and
     # 50-day avg dollar volume >= $20M (uses the 4mo ext_dfs download).
