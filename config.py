@@ -214,3 +214,24 @@ KNOWN_STOCKS = [
 ]
 
 KNOWN_STOCKS = list(set(KNOWN_STOCKS))
+
+# Extra stocks tracked ONLY in max_1d_moves_1y.json (1Y max 1-day gain/drop).
+# scanner.py never uses them in the clusters, records, volatility or Telegram
+# alert. To scan a stock everywhere, put it in KNOWN_STOCKS instead.
+MAX_MOVES_ONLY_STOCKS = [
+    'AGLT', 'CHTR', 'ECHO', 'FOX', 'FOXA', 'LYV', 'NWS', 'NWSA', 'OMC', 'SKYD', 'T', 'TKO', 'TMUS', 'TTWO', 'APTV', 'DECK', 'GPC', 'GRMN', 'HAS', 'LVS',
+    'MGM', 'NVR', 'PHM', 'ROST', 'TJX', 'TPR', 'TSCO', 'WSM', 'WYNN', 'ADM', 'BG', 'CASY', 'CHD', 'GIS', 'HRL', 'KDP', 'KMB', 'KR', 'MDLZ',
+    'MKC', 'MO', 'SJM', 'STZ', 'SYY', 'TSN', 'VYLR', 'APA', 'BKR', 'COP', 'DVN', 'EOG', 'EQT', 'EXE', 'HAL', 'MPC', 'OKE', 'PSX', 'SLB', 'TPL',
+    'TRGP', 'ACGL', 'AFL', 'AIZ', 'AJG', 'ALL', 'AMP', 'AON', 'ARES', 'BEN', 'BNY', 'BRO', 'CB', 'CFG', 'CINF', 'COF', 'CPAY', 'EG', 'ERIE', 'FIS',
+    'FITB', 'GL', 'GPN', 'HBAN', 'HIG', 'IVZ', 'JKHY', 'KEY', 'KKR', 'L', 'MET', 'MRSH', 'MSCI', 'MTB', 'NTRS', 'PFG', 'PNC', 'RF', 'RJF', 'STT',
+    'SYF', 'TFC', 'TROW', 'USB', 'WRB', 'WTW', 'BAX', 'BDX', 'BIIB', 'BMY', 'BSX', 'CAH', 'CI', 'CNC', 'COO', 'COR', 'CRL', 'DGX', 'DHR', 'DVA',
+    'DXCM', 'EW', 'GEHC', 'HCA', 'HSIC', 'ILMN', 'INCY', 'IQV', 'LH', 'MCK', 'MDT', 'MTD', 'PODD', 'RMD', 'ROIV', 'RVTY', 'SOLV', 'STE', 'SYK', 'UHS',
+    'VTRS', 'WAT', 'WST', 'ZBH', 'ZTS', 'ALLE', 'AME', 'AOS', 'AXON', 'BR', 'CARR', 'CHRW', 'CMI', 'CPRT', 'CSX', 'CTAS', 'DD', 'DOV', 'EFX', 'EME',
+    'EMR', 'EXPD', 'FAST', 'FDXF', 'FERG', 'FIX', 'FTV', 'GD', 'GWW', 'HII', 'HONA', 'HUBB', 'HWM', 'IEX', 'IR', 'ITW', 'J', 'JCI', 'LDOS', 'LHX',
+    'LII', 'MAS', 'NDSN', 'NSC', 'ODFL', 'OTIS', 'PAYX', 'PCAR', 'PNR', 'ROL', 'RSG', 'SNA', 'SWK', 'TDG', 'TT', 'TXT', 'URI', 'VLTO', 'VRSK', 'WAB',
+    'XYL', 'CDW', 'CTSH', 'FFIV', 'FICO', 'GDDY', 'GEN', 'HPQ', 'IT', 'JBL', 'MSI', 'NTAP', 'P', 'PTC', 'ROP', 'TDY', 'TEL', 'TYL', 'VRSN', 'AMCR',
+    'APD', 'AVY', 'BALL', 'CRH', 'ECL', 'IFF', 'IP', 'LYB', 'MLM', 'NUE', 'PKG', 'PPG', 'SHW', 'STLD', 'SW', 'VMC', 'BXP', 'CBRE', 'CCI', 'CPT',
+    'CSGP', 'DLR', 'DOC', 'ESS', 'EXR', 'FRT', 'HST', 'INVH', 'IRM', 'KIM', 'MAA', 'O', 'PLD', 'PSA', 'REG', 'SBAC', 'SPG', 'UDR', 'VICI', 'VMRK',
+    'VTR', 'WELL', 'WY', 'AEE', 'ATO', 'AWK', 'CMS', 'CNP', 'DTE', 'ED', 'EIX', 'ES', 'ETR', 'EVRG', 'FE', 'LNT', 'NI', 'PCG', 'PEG', 'PNW',
+    'PPL', 'SRE', 'WEC'
+]
