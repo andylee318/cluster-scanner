@@ -219,6 +219,7 @@ KNOWN_STOCKS = list(set(KNOWN_STOCKS))
 # scanner.py never uses them in the clusters, records, volatility or Telegram
 # alert. To scan a stock everywhere, put it in KNOWN_STOCKS instead.
 MAX_MOVES_ONLY_STOCKS = [
+    'SAIL', 'CVLT', 'YOU', 'CHYM', 'PCOR', 'GTLB', 'NAVN', 'HNGE', 'PCTY', 'RAL', 'DUOL', 'ATI', 'THC', 'GKOS', 'BTSG', 'BAH', 'MOH', 'LTH', 'BRKR', 'VSAT',
     'AGLT', 'CHTR', 'ECHO', 'FOX', 'FOXA', 'LYV', 'NWS', 'NWSA', 'OMC', 'SKYD', 'T', 'TKO', 'TMUS', 'TTWO', 'APTV', 'DECK', 'GPC', 'GRMN', 'HAS', 'LVS',
     'MGM', 'NVR', 'PHM', 'ROST', 'TJX', 'TPR', 'TSCO', 'WSM', 'WYNN', 'ADM', 'BG', 'CASY', 'CHD', 'GIS', 'HRL', 'KDP', 'KMB', 'KR', 'MDLZ',
     'MKC', 'MO', 'SJM', 'STZ', 'SYY', 'TSN', 'VYLR', 'APA', 'BKR', 'COP', 'DVN', 'EOG', 'EQT', 'EXE', 'HAL', 'MPC', 'OKE', 'PSX', 'SLB', 'TPL',
